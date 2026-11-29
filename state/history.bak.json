@@ -2503,7 +2503,7 @@
         "avg_watch_s": 5.3
       },
       "score": 41.86,
-      "metrics_at": "2026-11-28T03:54:41+00:00"
+      "metrics_at": "2026-11-29T03:55:11+00:00"
     },
     {
       "title": "Kolkata Metro Ka 2:45 AM Platform — Part 1",
@@ -2620,7 +2620,7 @@
         "avg_watch_s": 3.3
       },
       "score": 5.68,
-      "metrics_at": "2026-11-28T03:54:41+00:00"
+      "metrics_at": "2026-11-29T03:55:11+00:00"
     },
     {
       "title": "Mandvi Highway Ki 2:30 AM Lift — Part 1",
@@ -2744,7 +2744,7 @@
         "avg_watch_s": 6.0
       },
       "score": 8.89,
-      "metrics_at": "2026-11-28T03:54:41+00:00"
+      "metrics_at": "2026-11-29T03:55:11+00:00"
     },
     {
       "title": "Palamau Ka Purana Mahua — Part 1",
@@ -2860,7 +2860,7 @@
         "avg_watch_s": 3.7
       },
       "score": 6.25,
-      "metrics_at": "2026-11-28T03:54:41+00:00"
+      "metrics_at": "2026-11-29T03:55:11+00:00"
     },
     {
       "title": "Kullu Ki 3 AM Flashlight — Part 1",
@@ -2980,7 +2980,7 @@
         "avg_watch_s": 2.0
       },
       "score": 3.43,
-      "metrics_at": "2026-11-28T03:54:41+00:00"
+      "metrics_at": "2026-11-29T03:55:11+00:00"
     },
     {
       "title": "Osian Stepwell Ka 3 AM Flashlight — Part 1",
@@ -3090,17 +3090,17 @@
       "youtube_id": "TRulWIwCh8E",
       "youtube_url": "https://youtube.com/shorts/TRulWIwCh8E",
       "metrics": {
-        "views": 302,
-        "reach": 267,
+        "views": 303,
+        "reach": 268,
         "likes": 5,
         "comments": 0,
         "shares": 0,
         "saved": 0,
         "total_interactions": 6,
-        "avg_watch_s": 6.8
+        "avg_watch_s": 6.7
       },
-      "score": 27.35,
-      "metrics_at": "2026-11-28T03:54:41+00:00"
+      "score": 27.14,
+      "metrics_at": "2026-11-29T03:55:11+00:00"
     },
     {
       "title": "Purulia Express Ka 2:15 AM Dabba — Part 1",
@@ -3207,7 +3207,7 @@
       "youtube_url": "https://youtube.com/shorts/XA4dKYeq7GQ",
       "metrics": {
         "views": 129,
-        "reach": 112,
+        "reach": 113,
         "likes": 1,
         "comments": 0,
         "shares": 0,
@@ -3216,7 +3216,7 @@
         "avg_watch_s": 5.7
       },
       "score": 18.78,
-      "metrics_at": "2026-11-28T03:54:41+00:00"
+      "metrics_at": "2026-11-29T03:55:11+00:00"
     },
     {
       "title": "Ratnagiri Ka 3 AM Kuan — Part 1",
@@ -3322,7 +3322,19 @@
       "permalink": "https://www.instagram.com/reel/DgQABN6hp8n/",
       "posted_at": "2026-11-27T15:47:10+00:00",
       "youtube_id": "BhMCou1vMXo",
-      "youtube_url": "https://youtube.com/shorts/BhMCou1vMXo"
+      "youtube_url": "https://youtube.com/shorts/BhMCou1vMXo",
+      "metrics": {
+        "views": 133,
+        "reach": 124,
+        "likes": 1,
+        "comments": 0,
+        "shares": 2,
+        "saved": 0,
+        "total_interactions": 3,
+        "avg_watch_s": 6.0
+      },
+      "score": 91.66,
+      "metrics_at": "2026-11-29T03:55:11+00:00"
     },
     {
       "title": "Khed Shivapur Ka 2 AM Tel-Diya — Part 1",
@@ -3417,18 +3429,60 @@
       "posted_at": "2026-11-28T15:47:08+00:00",
       "youtube_id": "phcO8iHWOZY",
       "youtube_url": "https://youtube.com/shorts/phcO8iHWOZY"
+    },
+    {
+      "title": "Murshidabad Bari Ka 2:15 AM Aina — Part 1",
+      "series_title": "Murshidabad Bari Ka 2:15 AM Aina",
+      "series_id": "20261129-murshidabad-bari-ka-2-15-am-aina",
+      "part": 1,
+      "total_parts": 1,
+      "format": "purani_haveli",
+      "hook": "Aaina saaf… aur uske peeche koi purana chehra!",
+      "critic_score": 79,
+      "voice_engine": "gemini",
+      "images": [
+        "cloudflare"
+      ],
+      "duration_s": 62.073,
+      "file": "reel-20261129-035510.mp4",
+      "caption": "Murshidabad ka 2:15 AM wala rahasya | Bhoot ki kahani | Hindi horror story\n\nTum akele aine ke saamne hote toh mirror touch karte ya nahi? 👀\n\nYe reel us dost ko bhejo jo raat ko akele aine me baal theek karta hai 👀\nRoz 1 PM aur 9 PM nayi darawni kahani 🕯️ Follow karo\n\n(kalpanik kahani)\n.\n.\n#darawnikahani #hindistory #horrorstories #bhootiyakahani #hindihorrorstory #murshidabad #bhootiyahaveli #ainekarahasya",
+      "qa": {
+        "ok": true,
+        "errors": [],
+        "warnings": [],
+        "duration_s": 62.1,
+        "loudness_lufs": -14.4,
+        "voice_engine": "gemini",
+        "image_providers": [
+          "cloudflare"
+        ],
+        "redrawn": [],
+        "gemini_images": 0,
+        "gpu_motion_clips": 0,
+        "modal_usd": 0.0,
+        "cloudflare_neurons": 2903,
+        "hq_images": 0,
+        "est_cost_usd": 0.103,
+        "month_spend_usd": 5.92
+      },
+      "style": "illustrated",
+      "media_id": "18002294379024659",
+      "permalink": "https://www.instagram.com/reel/DgUSqVISbP3/",
+      "posted_at": "2026-11-29T07:47:09+00:00",
+      "youtube_id": "AEvDC4t5TJk",
+      "youtube_url": "https://youtube.com/shorts/AEvDC4t5TJk"
     }
   ],
   "used_video_ids": [],
-  "learnings": "Best performers:\n- [family_bond] \"Tezpur Hospital Ka 2:45 AM Call — Part 1\" · hook: \"Bhaiya!\" · views 138, shares 3, saves 0, comments 0, watched on average 6.9s of 59s (12%)\n- [family_bond] \"Devgad Ghat Ki Aakhri Auto — Part 1\" · hook: \"Devgad Ghat par raat do baje, saaya peeche pada tha...\" · views 150, shares 1, saves 1, comments 0, watched on average 8.1s of 64s (13%)\n- [family_bond] \"Choti Line Ki Akhri Bus — Part 1\" · hook: \"Raat ke dhai baje, Raniganj ki is sunsaan sadak par...\" · views 147, shares 0, saves 0, comments 0, watched on average 12.1s of 117s (10%)\nWeakest performers:\n- [lok_katha] \"Bundelkhand Ka Ulti Ghanti Peepal — Part 1\" · hook: \"Us raat Geeta ne apni hi awaaz suni…\" · views 121, shares 0, saves 0, comments 0, watched on average 3.7s of 60s (6%)\n- [safar] \"Satpura Ghat Ki 3 AM Bus — Part 1\" · hook: \"Is bus mein solah log nahi... sirf tum zinda ho!\" · views 196, shares 0, saves 0, comments 0, watched on average 3.3s of 60s (5%)\n- [friends_dare] \"Shillong Hospital Ka 3 AM Live Stream — Part 1\" · hook: \"Screen par teen chehre the... par camera box char dikha raha tha.\" · views 119, shares 0, saves 0, comments 0, watched on average 2.0s of 60s (3%)\nStory-type average SCORES (a points score, not seconds; higher is better): {\"family_bond\": {\"n\": 10, \"avg\": 56.18}, \"lok_katha\": {\"n\": 10, \"avg\": 39.27}, \"village_secret\": {\"n\": 6, \"avg\": 26.41}, \"purani_haveli\": {\"n\": 2, \"avg\": 9.73}, \"friends_dare\": {\"n\": 7, \"avg\": 32.79}, \"shehar\": {\"n\": 5, \"avg\": 43.78}, \"safar\": {\"n\": 9, \"avg\": 18.89}, \"asli_jagah\": {\"n\": 4, \"avg\": 17.76}, \"rahasya\": {\"n\": 2, \"avg\": 31.27}}\nLessons:\n- Prioritize the 'family_bond' story type, as it achieves the highest average score (56.18) compared to weaker formats like 'safar' (18.89) and 'purani_haveli' (9.73).\n- Use direct, urgent dialogue or immediate atmospheric placement for hooks, such as 'Bhaiya!' or specific late-night location setups, which help retain viewers past the 8-second mark.\n- Avoid overly complex or slow-burn hooks like 'Is bus mein solah log nahi... sirf tum zinda ho!', which result in extremely low watch times (under 4 seconds).\n- Keep total video lengths tighter; extremely long runtimes (over 100 seconds) combined with slow pacing cause steep drop-offs in watch percentage (averaging around 10-13%).",
+  "learnings": "Best performers:\n- [family_bond] \"Tezpur Hospital Ka 2:45 AM Call — Part 1\" · hook: \"Bhaiya!\" · views 138, shares 3, saves 0, comments 0, watched on average 6.9s of 59s (12%)\n- [family_bond] \"Devgad Ghat Ki Aakhri Auto — Part 1\" · hook: \"Devgad Ghat par raat do baje, saaya peeche pada tha...\" · views 150, shares 1, saves 1, comments 0, watched on average 8.1s of 64s (13%)\n- [family_bond] \"Choti Line Ki Akhri Bus — Part 1\" · hook: \"Raat ke dhai baje, Raniganj ki is sunsaan sadak par...\" · views 147, shares 0, saves 0, comments 0, watched on average 12.1s of 117s (10%)\nWeakest performers:\n- [lok_katha] \"Bundelkhand Ka Ulti Ghanti Peepal — Part 1\" · hook: \"Us raat Geeta ne apni hi awaaz suni…\" · views 121, shares 0, saves 0, comments 0, watched on average 3.7s of 60s (6%)\n- [safar] \"Satpura Ghat Ki 3 AM Bus — Part 1\" · hook: \"Is bus mein solah log nahi... sirf tum zinda ho!\" · views 196, shares 0, saves 0, comments 0, watched on average 3.3s of 60s (5%)\n- [friends_dare] \"Shillong Hospital Ka 3 AM Live Stream — Part 1\" · hook: \"Screen par teen chehre the... par camera box char dikha raha tha.\" · views 119, shares 0, saves 0, comments 0, watched on average 2.0s of 60s (3%)\nStory-type average SCORES (a points score, not seconds; higher is better): {\"family_bond\": {\"n\": 10, \"avg\": 56.18}, \"lok_katha\": {\"n\": 11, \"avg\": 44.03}, \"village_secret\": {\"n\": 6, \"avg\": 26.41}, \"purani_haveli\": {\"n\": 2, \"avg\": 9.73}, \"friends_dare\": {\"n\": 7, \"avg\": 32.79}, \"shehar\": {\"n\": 5, \"avg\": 43.78}, \"safar\": {\"n\": 9, \"avg\": 18.87}, \"asli_jagah\": {\"n\": 4, \"avg\": 17.76}, \"rahasya\": {\"n\": 2, \"avg\": 31.27}}\nLessons:\n- Lean into the 'family_bond' story type, which performs significantly better with an average score of 56.18 compared to weaker formats like 'purani_haveli' (9.73) and 'asli_jagah' (17.76).\n- Avoid overly complex or weak hooks like the one used in the Shillong Hospital live stream, which resulted in an abysmal 2.0s watch time (3%), whereas direct conversational hooks like 'Bhaiya!' in family bond stories yield better retention (up to 12.1s).\n- Keep overall video lengths shorter or pace the narrative much faster; current watch times peak around 12 seconds out of 117 seconds, showing severe drop-offs for long-form reels.\n- Eliminate 'safar' and 'village_secret' themes as they show low average scores (18.87 and 26.41 respectively) and fail to drive meaningful shares or saves.",
   "format_scores": {
     "family_bond": {
       "n": 10,
       "avg": 56.18
     },
     "lok_katha": {
-      "n": 10,
-      "avg": 39.27
+      "n": 11,
+      "avg": 44.03
     },
     "village_secret": {
       "n": 6,
@@ -3448,7 +3502,7 @@
     },
     "safar": {
       "n": 9,
-      "avg": 18.89
+      "avg": 18.87
     },
     "asli_jagah": {
       "n": 4,
@@ -3516,25 +3570,16 @@
     "Ratnagiri Ka 3 AM Kuan",
     "Sonpur Ka 3 AM Handloom",
     "Khed Shivapur Ka 2 AM Tel-Diya",
-    "Bhopal Ki 2:30 AM Haveli"
+    "Bhopal Ki 2:30 AM Haveli",
+    "Murshidabad Bari Ka 2:15 AM Aina"
   ],
   "spend": {
     "month": "2026-11",
-    "usd": 5.8152
+    "usd": 5.9185
   },
   "last_voice_style": "narrator",
   "last_narrator_gender": "female",
   "story_log": [
-    {
-      "title": "Chettinad ki Brass Tijori",
-      "format": "village_secret",
-      "parts": 1,
-      "region": "Tamil Nadu (Chettinad region)",
-      "setting": "A dimly lit, 100-year-old courtyard mansion (Athangudi tiles, heavy teak pillars) in a quiet Tamil village during a rainstorm.",
-      "entity": "Ancestral Soul Protector / Spirit of the Locked Safe",
-      "protagonist": "Ananya, 24, a newlyweds' bahu visiting her husband's ancestral home",
-      "emotion": "Guilt and a mother-in-law's unspoken protective sacrifice"
-    },
     {
       "title": "Devgad Ghat Ki Aakhri Auto",
       "format": "family_bond",
@@ -3955,6 +4000,17 @@
       "entity": null,
       "protagonist": "Rehan, 23, caring grandson helping his aging Nani pack her ancestral house",
       "emotion": "Grandmotherly love, hidden sacrifice, and tragic realization"
+    },
+    {
+      "title": "Murshidabad Bari Ka 2:15 AM Aina",
+      "format": "purani_haveli",
+      "parts": 1,
+      "twist": "Debu frantically screams and bangs against the glass, only to watch his own modern body pick up his smartphone, text his fiancée 'packing done, coming home', an",
+      "region": "West Bengal (Murshidabad)",
+      "setting": "A decaying British-era zamindar mansion on the banks of the Bhagirathi river, filled with dust-covered Belgian chandeliers and towering ornate mirrors, lit by the pale midnight glow.",
+      "entity": "Aina-Bandhan / The Belgian Mirror Trap (Time slip possession)",
+      "protagonist": "Debu, 26, antique restorer documenting family heirlooms for digital auction",
+      "emotion": "Obsessive curiosity, rising terror, and chilling entrapment"
     }
   ],
   "followers": 1,
@@ -3971,12 +4027,12 @@
     "usd": 0.0
   },
   "cf_day": {
-    "date": "2026-11-28",
-    "used": 8367
+    "date": "2026-11-29",
+    "used": 2903
   },
   "style_scores": {
     "illustrated": {
-      "n": 36,
+      "n": 37,
       "avg_watch_s": 7.6,
       "avg_reach": 130
     },
