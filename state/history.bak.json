@@ -2503,7 +2503,7 @@
         "avg_watch_s": 5.3
       },
       "score": 41.86,
-      "metrics_at": "2026-12-02T03:39:27+00:00"
+      "metrics_at": "2026-12-03T03:10:01+00:00"
     },
     {
       "title": "Kolkata Metro Ka 2:45 AM Platform — Part 1",
@@ -2620,7 +2620,7 @@
         "avg_watch_s": 3.3
       },
       "score": 5.68,
-      "metrics_at": "2026-12-02T03:39:27+00:00"
+      "metrics_at": "2026-12-03T03:10:01+00:00"
     },
     {
       "title": "Mandvi Highway Ki 2:30 AM Lift — Part 1",
@@ -2744,7 +2744,7 @@
         "avg_watch_s": 6.0
       },
       "score": 8.89,
-      "metrics_at": "2026-12-02T03:39:27+00:00"
+      "metrics_at": "2026-12-03T03:10:01+00:00"
     },
     {
       "title": "Palamau Ka Purana Mahua — Part 1",
@@ -2860,7 +2860,7 @@
         "avg_watch_s": 3.7
       },
       "score": 6.25,
-      "metrics_at": "2026-12-02T03:39:27+00:00"
+      "metrics_at": "2026-12-03T03:10:01+00:00"
     },
     {
       "title": "Kullu Ki 3 AM Flashlight — Part 1",
@@ -2980,7 +2980,7 @@
         "avg_watch_s": 2.0
       },
       "score": 3.43,
-      "metrics_at": "2026-12-02T03:39:27+00:00"
+      "metrics_at": "2026-12-03T03:10:01+00:00"
     },
     {
       "title": "Osian Stepwell Ka 3 AM Flashlight — Part 1",
@@ -3100,7 +3100,7 @@
         "avg_watch_s": 6.7
       },
       "score": 27.14,
-      "metrics_at": "2026-12-02T03:39:27+00:00"
+      "metrics_at": "2026-12-03T03:10:01+00:00"
     },
     {
       "title": "Purulia Express Ka 2:15 AM Dabba — Part 1",
@@ -3216,7 +3216,7 @@
         "avg_watch_s": 5.7
       },
       "score": 18.78,
-      "metrics_at": "2026-12-02T03:39:27+00:00"
+      "metrics_at": "2026-12-03T03:10:01+00:00"
     },
     {
       "title": "Ratnagiri Ka 3 AM Kuan — Part 1",
@@ -3334,7 +3334,7 @@
         "avg_watch_s": 6.0
       },
       "score": 91.66,
-      "metrics_at": "2026-12-02T03:39:27+00:00"
+      "metrics_at": "2026-12-03T03:10:01+00:00"
     },
     {
       "title": "Khed Shivapur Ka 2 AM Tel-Diya — Part 1",
@@ -3452,7 +3452,7 @@
         "avg_watch_s": 7.1
       },
       "score": 20.92,
-      "metrics_at": "2026-12-02T03:39:27+00:00"
+      "metrics_at": "2026-12-03T03:10:01+00:00"
     },
     {
       "title": "Murshidabad Bari Ka 2:15 AM Aina — Part 1",
@@ -3563,7 +3563,7 @@
         "avg_watch_s": 5.6
       },
       "score": 43.08,
-      "metrics_at": "2026-12-02T03:39:27+00:00"
+      "metrics_at": "2026-12-03T03:10:01+00:00"
     },
     {
       "title": "Solan By-Pass Ka 2 AM Dhaba — Part 1",
@@ -3683,7 +3683,7 @@
         "avg_watch_s": 9.2
       },
       "score": 28.71,
-      "metrics_at": "2026-12-02T03:39:27+00:00"
+      "metrics_at": "2026-12-03T03:10:01+00:00"
     },
     {
       "title": "Guwahati Post Office Ka 3 AM Parcel — Part 1",
@@ -3790,7 +3790,19 @@
       "permalink": "https://www.instagram.com/reel/DgaTLWpBhms/",
       "posted_at": "2026-12-01T15:47:11+00:00",
       "youtube_id": "oO98ETJOWdk",
-      "youtube_url": "https://youtube.com/shorts/oO98ETJOWdk"
+      "youtube_url": "https://youtube.com/shorts/oO98ETJOWdk",
+      "metrics": {
+        "views": 117,
+        "reach": 104,
+        "likes": 0,
+        "comments": 0,
+        "shares": 0,
+        "saved": 0,
+        "total_interactions": 0,
+        "avg_watch_s": 5.6
+      },
+      "score": 11.19,
+      "metrics_at": "2026-12-03T03:10:01+00:00"
     },
     {
       "title": "Gaya Junction Ka 3:00 AM WhatsApp Message — Part 1",
@@ -3885,10 +3897,56 @@
       "posted_at": "2026-12-02T15:47:09+00:00",
       "youtube_id": "VvXUatRk8-A",
       "youtube_url": "https://youtube.com/shorts/VvXUatRk8-A"
+    },
+    {
+      "title": "Sawantwadi Wada Ki Amavas Kholi — Part 1",
+      "series_title": "Sawantwadi Wada Ki Amavas Kholi",
+      "series_id": "20261203-sawantwadi-wada-ki-amavas-kholi",
+      "part": 1,
+      "total_parts": 1,
+      "format": "village_secret",
+      "hook": "Aaj raat aaine mein tumhara aks badal jayega, Arjun!",
+      "critic_score": 77,
+      "voice_engine": "gemini",
+      "images": [
+        "cloudflare"
+      ],
+      "duration_s": 52.033,
+      "file": "reel-20261203-031000.mp4",
+      "caption": "Sawantwadi Wada ka sach | Bhoot ki kahani | Hindi horror story\n\nTum aaji ke wada ki band kholi ka darwaza kholte ya nahi? 👀\n\nYe reel us dost ko bhejo jo purane gharon mein akele jaane ki zidd karta hai.\nRoz 1 PM aur 9 PM nayi darawni kahani 🕯️ Follow karo\n\n(kalpanik kahani)\n.\n.\n#darawnikahani #hindistory #horrorstories #bhootiyakahani #hindihorrorstory #konkanighost #amavasya #bhootiyaaveli",
+      "qa": {
+        "ok": true,
+        "errors": [],
+        "warnings": [],
+        "duration_s": 52.1,
+        "loudness_lufs": -14.2,
+        "voice_engine": "gemini",
+        "image_providers": [
+          "cloudflare"
+        ],
+        "redrawn": [
+          "I4",
+          "I4",
+          "I1"
+        ],
+        "gemini_images": 0,
+        "gpu_motion_clips": 0,
+        "modal_usd": 0.0,
+        "cloudflare_neurons": 3871,
+        "hq_images": 0,
+        "est_cost_usd": 0.131,
+        "month_spend_usd": 0.8
+      },
+      "style": "illustrated",
+      "media_id": "17879178237587336",
+      "permalink": "https://www.instagram.com/reel/Dgel4kZMcim/",
+      "posted_at": "2026-12-03T07:47:09+00:00",
+      "youtube_id": "eoTxVT9ERA0",
+      "youtube_url": "https://youtube.com/shorts/eoTxVT9ERA0"
     }
   ],
   "used_video_ids": [],
-  "learnings": "Best performers:\n- [family_bond] \"Tezpur Hospital Ka 2:45 AM Call — Part 1\" · hook: \"Bhaiya!\" · views 138, shares 3, saves 0, comments 0, watched on average 6.9s of 59s (12%)\n- [family_bond] \"Devgad Ghat Ki Aakhri Auto — Part 1\" · hook: \"Devgad Ghat par raat do baje, saaya peeche pada tha...\" · views 150, shares 1, saves 1, comments 0, watched on average 8.1s of 64s (13%)\n- [family_bond] \"Choti Line Ki Akhri Bus — Part 1\" · hook: \"Raat ke dhai baje, Raniganj ki is sunsaan sadak par...\" · views 147, shares 0, saves 0, comments 0, watched on average 12.1s of 117s (10%)\nWeakest performers:\n- [safar] \"Satpura Ghat Ki 3 AM Bus — Part 1\" · hook: \"Is bus mein solah log nahi... sirf tum zinda ho!\" · views 196, shares 0, saves 0, comments 0, watched on average 3.3s of 60s (5%)\n- [family_bond] \"Solan By-Pass Ka 2 AM Dhaba — Part 1\" · hook: \"Barog tunnel ke paas car kabhi nahi pahunchi...\" · views 112, shares 0, saves 0, comments 0, watched on average 3.0s of 56s (5%)\n- [friends_dare] \"Shillong Hospital Ka 3 AM Live Stream — Part 1\" · hook: \"Screen par teen chehre the... par camera box char dikha raha tha.\" · views 119, shares 0, saves 0, comments 0, watched on average 2.0s of 60s (3%)\nStory-type average SCORES (a points score, not seconds; higher is better): {\"family_bond\": {\"n\": 13, \"avg\": 49.16}, \"lok_katha\": {\"n\": 12, \"avg\": 41.52}, \"village_secret\": {\"n\": 6, \"avg\": 26.41}, \"purani_haveli\": {\"n\": 4, \"avg\": 13.9}, \"friends_dare\": {\"n\": 7, \"avg\": 32.79}, \"shehar\": {\"n\": 5, \"avg\": 43.78}, \"safar\": {\"n\": 9, \"avg\": 18.85}, \"asli_jagah\": {\"n\": 4, \"avg\": 17.76}, \"rahasya\": {\"n\": 3, \"avg\": 24.25}}\nLessons:\n- Prioritize the family_bond story type, as it achieves the highest average score (49.16) compared to weaker formats like purani_haveli (13.9) and safar (18.85).\n- Keep hooks direct and conversational, such as addressing the listener directly with 'Bhaiya!' or establishing a specific eerie location immediately to increase average watch time above 10 seconds.\n- Avoid overly complex or conceptual hooks (like counting extra faces on a screen) which lead to immediate drop-offs and very low watch times under 3 seconds.\n- Keep total video duration shorter or pace the narrative much faster, as current completion rates are critically low (3% to 13% of total length watched).",
+  "learnings": "Best performers:\n- [family_bond] \"Tezpur Hospital Ka 2:45 AM Call — Part 1\" · hook: \"Bhaiya!\" · views 138, shares 3, saves 0, comments 0, watched on average 6.9s of 59s (12%)\n- [family_bond] \"Devgad Ghat Ki Aakhri Auto — Part 1\" · hook: \"Devgad Ghat par raat do baje, saaya peeche pada tha...\" · views 150, shares 1, saves 1, comments 0, watched on average 8.1s of 64s (13%)\n- [family_bond] \"Choti Line Ki Akhri Bus — Part 1\" · hook: \"Raat ke dhai baje, Raniganj ki is sunsaan sadak par...\" · views 147, shares 0, saves 0, comments 0, watched on average 12.1s of 117s (10%)\nWeakest performers:\n- [safar] \"Satpura Ghat Ki 3 AM Bus — Part 1\" · hook: \"Is bus mein solah log nahi... sirf tum zinda ho!\" · views 196, shares 0, saves 0, comments 0, watched on average 3.3s of 60s (5%)\n- [family_bond] \"Solan By-Pass Ka 2 AM Dhaba — Part 1\" · hook: \"Barog tunnel ke paas car kabhi nahi pahunchi...\" · views 112, shares 0, saves 0, comments 0, watched on average 3.0s of 56s (5%)\n- [friends_dare] \"Shillong Hospital Ka 3 AM Live Stream — Part 1\" · hook: \"Screen par teen chehre the... par camera box char dikha raha tha.\" · views 119, shares 0, saves 0, comments 0, watched on average 2.0s of 60s (3%)\nStory-type average SCORES (a points score, not seconds; higher is better): {\"family_bond\": {\"n\": 13, \"avg\": 49.16}, \"lok_katha\": {\"n\": 12, \"avg\": 41.52}, \"village_secret\": {\"n\": 6, \"avg\": 26.41}, \"purani_haveli\": {\"n\": 4, \"avg\": 13.9}, \"friends_dare\": {\"n\": 7, \"avg\": 32.79}, \"shehar\": {\"n\": 5, \"avg\": 43.78}, \"safar\": {\"n\": 9, \"avg\": 18.85}, \"asli_jagah\": {\"n\": 4, \"avg\": 17.76}, \"rahasya\": {\"n\": 4, \"avg\": 20.99}}\nLessons:\n- Prioritize the 'family_bond' and 'shehar' story types, as they yield the highest average performance scores (49.16 and 43.78 respectively), while avoiding 'purani_haveli' and 'safar' which score poorly.\n- Keep hooks direct and immersive using specific time and location markers like 'Raat ke dhai baje' to slightly improve watch time, though overall retention remains a challenge across all lengths.\n- Avoid overly complex or convoluted hooks (like the Shillong Hospital live stream) which led to the lowest watch times (2.0s average).\n- Drastically reduce total video duration; current lengths (56 to 117 seconds) result in very poor completion rates (3% to 13%), severely hurting algorithmic distribution.",
   "format_scores": {
     "family_bond": {
       "n": 13,
@@ -3923,8 +3981,8 @@
       "avg": 17.76
     },
     "rahasya": {
-      "n": 3,
-      "avg": 24.25
+      "n": 4,
+      "avg": 20.99
     }
   },
   "series": null,
@@ -3992,25 +4050,16 @@
     "Guwahati Post Office Ka 3 AM Parcel",
     "Bikaner Ka 2 AM Sangeet",
     "Gaya Junction Ka 3:00 AM WhatsApp Message",
-    "Mukteshwar Ki Amavas Rasoi"
+    "Mukteshwar Ki Amavas Rasoi",
+    "Sawantwadi Wada Ki Amavas Kholi"
   ],
   "spend": {
     "month": "2026-12",
-    "usd": 0.6665
+    "usd": 0.7975
   },
   "last_voice_style": "narrator",
   "last_narrator_gender": "female",
   "story_log": [
-    {
-      "title": "Dow Hill Kurseong Ki 3 AM Ghanti",
-      "format": "asli_jagah",
-      "parts": 1,
-      "region": "West Bengal (Kurseong, Darjeeling district)",
-      "setting": "The misty, pine-lined road between Dow Hill and Victoria Boys' School in Kurseong at 3:15 AM inside an old Maruti 800.",
-      "entity": "Headless Boy of Dow Hill / Protective Father's Ghost",
-      "protagonist": "Neel, 21, male, college student driving home",
-      "emotion": "Deep grief, son's longing, and heartbreaking protective love"
-    },
     {
       "title": "Shaniwar Wada Ki Poornima Raat",
       "format": "asli_jagah",
@@ -4439,6 +4488,17 @@
       "entity": "Karmic Sacrifice / Living Family Curse (Elderly matriarch practicing dark longevity rites)",
       "protagonist": "Varun, 22, college student spending his semester break at his Nani's mountain home",
       "emotion": "Betrayal, dread, and horror of family betrayal"
+    },
+    {
+      "title": "Sawantwadi Wada Ki Amavas Kholi",
+      "format": "village_secret",
+      "parts": 1,
+      "twist": "Rahul looks into the glass and sees his own reflection swapped—his brother steps out into the real world, while Rahul is pulled into the mirror as the new sacri",
+      "region": "Maharashtra (Konkan coast)",
+      "setting": "A creaky 100-year-old Konkani ancestral wada during a heavy monsoon night on Amavasya, lit by flickering oil lamps.",
+      "entity": "Khandit-Chhaya / The Debt-Bound Spirit (Family Curse)",
+      "protagonist": "Rahul, 22, college student spending monsoon break at his Aaji's ancestral wada",
+      "emotion": "Guilt, dread, and horrifying family discovery"
     }
   ],
   "followers": 1,
@@ -4455,14 +4515,14 @@
     "usd": 0.0
   },
   "cf_day": {
-    "date": "2026-12-02",
-    "used": 7965
+    "date": "2026-12-03",
+    "used": 3871
   },
   "style_scores": {
     "illustrated": {
-      "n": 44,
-      "avg_watch_s": 7.4,
-      "avg_reach": 129
+      "n": 45,
+      "avg_watch_s": 7.3,
+      "avg_reach": 128
     },
     "cinematic": {
       "n": 3,
