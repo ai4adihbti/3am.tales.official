@@ -2563,7 +2563,7 @@
         "avg_watch_s": 10.1
       },
       "score": 43.69,
-      "metrics_at": "2026-12-03T10:54:40+00:00"
+      "metrics_at": "2026-12-04T10:54:38+00:00"
     },
     {
       "title": "Satpura Ghat Ki 3 AM Bus — Part 1",
@@ -2682,7 +2682,7 @@
         "avg_watch_s": 6.1
       },
       "score": 18.97,
-      "metrics_at": "2026-12-03T10:54:40+00:00"
+      "metrics_at": "2026-12-04T10:54:38+00:00"
     },
     {
       "title": "Jaigarh Creek Ki 2:45 AM Ferry — Part 1",
@@ -2802,7 +2802,7 @@
         "avg_watch_s": 12.5
       },
       "score": 61.56,
-      "metrics_at": "2026-12-03T10:54:40+00:00"
+      "metrics_at": "2026-12-04T10:54:38+00:00"
     },
     {
       "title": "Bundelkhand Ka Ulti Ghanti Peepal — Part 1",
@@ -2920,7 +2920,7 @@
         "avg_watch_s": 8.5
       },
       "score": 31.67,
-      "metrics_at": "2026-12-03T10:54:40+00:00"
+      "metrics_at": "2026-12-04T10:54:38+00:00"
     },
     {
       "title": "Shillong Hospital Ka 3 AM Live Stream — Part 1",
@@ -3040,7 +3040,7 @@
         "avg_watch_s": 8.3
       },
       "score": 47.49,
-      "metrics_at": "2026-12-03T10:54:40+00:00"
+      "metrics_at": "2026-12-04T10:54:38+00:00"
     },
     {
       "title": "Mokama Ghat Ki 3:15 AM Bus — Part 1",
@@ -3158,7 +3158,7 @@
         "avg_watch_s": 13.2
       },
       "score": 18.92,
-      "metrics_at": "2026-12-03T10:54:40+00:00"
+      "metrics_at": "2026-12-04T10:54:38+00:00"
     },
     {
       "title": "Thar Express Ki 3 AM Mahfil — Part 1",
@@ -3276,7 +3276,7 @@
         "avg_watch_s": 6.5
       },
       "score": 45.27,
-      "metrics_at": "2026-12-03T10:54:40+00:00"
+      "metrics_at": "2026-12-04T10:54:38+00:00"
     },
     {
       "title": "Sonpur Ka 3 AM Handloom — Part 1",
@@ -3394,7 +3394,7 @@
         "avg_watch_s": 8.4
       },
       "score": 13.87,
-      "metrics_at": "2026-12-03T10:54:40+00:00"
+      "metrics_at": "2026-12-04T10:54:38+00:00"
     },
     {
       "title": "Bhopal Ki 2:30 AM Haveli — Part 1",
@@ -3506,7 +3506,7 @@
         "avg_watch_s": 4.7
       },
       "score": 15.22,
-      "metrics_at": "2026-12-03T10:54:40+00:00"
+      "metrics_at": "2026-12-04T10:54:38+00:00"
     },
     {
       "title": "Thrissur Ka 2:30 AM Snakeboat — Part 1",
@@ -3623,7 +3623,7 @@
         "avg_watch_s": 3.0
       },
       "score": 5.43,
-      "metrics_at": "2026-12-03T10:54:40+00:00"
+      "metrics_at": "2026-12-04T10:54:38+00:00"
     },
     {
       "title": "Bhoomi ki Raat ka Pyaar — Part 1",
@@ -3743,7 +3743,7 @@
         "avg_watch_s": 6.1
       },
       "score": 10.21,
-      "metrics_at": "2026-12-03T10:54:40+00:00"
+      "metrics_at": "2026-12-04T10:54:38+00:00"
     },
     {
       "title": "Bikaner Ka 2 AM Sangeet — Part 1",
@@ -3859,10 +3859,10 @@
         "shares": 0,
         "saved": 0,
         "total_interactions": 1,
-        "avg_watch_s": 11.2
+        "avg_watch_s": 11.1
       },
-      "score": 27.79,
-      "metrics_at": "2026-12-03T10:54:40+00:00"
+      "score": 27.62,
+      "metrics_at": "2026-12-04T10:54:38+00:00"
     },
     {
       "title": "Mukteshwar Ki Amavas Rasoi — Part 1",
@@ -3966,7 +3966,19 @@
       "permalink": "https://www.instagram.com/reel/Dgel4kZMcim/",
       "posted_at": "2026-12-03T07:47:09+00:00",
       "youtube_id": "eoTxVT9ERA0",
-      "youtube_url": "https://youtube.com/shorts/eoTxVT9ERA0"
+      "youtube_url": "https://youtube.com/shorts/eoTxVT9ERA0",
+      "metrics": {
+        "views": 121,
+        "reach": 114,
+        "likes": 0,
+        "comments": 0,
+        "shares": 0,
+        "saved": 0,
+        "total_interactions": 0,
+        "avg_watch_s": 5.7
+      },
+      "score": 11.08,
+      "metrics_at": "2026-12-04T10:54:38+00:00"
     },
     {
       "title": "Agrasen Ki Baoli Ka 3 AM Reflection — Part 1",
@@ -4059,10 +4071,57 @@
       "posted_at": "2026-12-04T07:47:09+00:00",
       "youtube_id": "29WcwvV18H0",
       "youtube_url": "https://youtube.com/shorts/29WcwvV18H0"
+    },
+    {
+      "title": "Hitec City Ka 3 AM Shared Cab — Part 1",
+      "series_title": "Hitec City Ka 3 AM Shared Cab",
+      "series_id": "20261204-hitec-city-ka-3-am-shared-cab",
+      "part": 1,
+      "total_parts": 1,
+      "format": "shehar",
+      "hook": "kya?",
+      "critic_score": 83,
+      "voice_engine": "gemini",
+      "images": [
+        "cloudflare"
+      ],
+      "duration_s": 56.675,
+      "file": "reel-20261204-105437.mp4",
+      "caption": "Hitec City 3 AM cab ka sach | Bhoot ki kahani | Hindi horror story\n\nTum aisi cab mein hote toh front seat waale ko dekhte ya nahi? 👀\n\nYe reel us dost ko bhejo jo roz raat 3 baje akele cab leta hai\nRoz 1 PM aur 9 PM nayi darawni kahani 🕯️ Follow karo\n\n(kalpanik kahani)\n.\n.\n#darawnikahani #hindistory #horrorstories #bhootiyakahani #hindihorrorstory #hiteccity #cabhunts",
+      "qa": {
+        "ok": true,
+        "errors": [],
+        "warnings": [],
+        "duration_s": 56.7,
+        "loudness_lufs": -14.2,
+        "voice_engine": "gemini",
+        "image_providers": [
+          "cloudflare"
+        ],
+        "redrawn": [
+          "I7",
+          "I4",
+          "I4",
+          "I10"
+        ],
+        "gemini_images": 0,
+        "gpu_motion_clips": 0,
+        "modal_usd": 0.0,
+        "cloudflare_neurons": 4122,
+        "hq_images": 0,
+        "est_cost_usd": 0.092,
+        "month_spend_usd": 1.09
+      },
+      "style": "illustrated",
+      "media_id": "18131666255489724",
+      "permalink": "https://www.instagram.com/reel/DgiBoTuB1Kt/",
+      "posted_at": "2026-12-04T15:47:10+00:00",
+      "youtube_id": "dUiG3KoZg3g",
+      "youtube_url": "https://youtube.com/shorts/dUiG3KoZg3g"
     }
   ],
   "used_video_ids": [],
-  "learnings": "Best performers:\n- [family_bond] \"Tezpur Hospital Ka 2:45 AM Call — Part 1\" · hook: \"Bhaiya!\" · views 138, shares 3, saves 0, comments 0, watched on average 6.9s of 59s (12%)\n- [family_bond] \"Devgad Ghat Ki Aakhri Auto — Part 1\" · hook: \"Devgad Ghat par raat do baje, saaya peeche pada tha...\" · views 150, shares 1, saves 1, comments 0, watched on average 8.1s of 64s (13%)\n- [family_bond] \"Choti Line Ki Akhri Bus — Part 1\" · hook: \"Raat ke dhai baje, Raniganj ki is sunsaan sadak par...\" · views 147, shares 0, saves 0, comments 0, watched on average 12.1s of 117s (10%)\nWeakest performers:\n- [safar] \"Satpura Ghat Ki 3 AM Bus — Part 1\" · hook: \"Is bus mein solah log nahi... sirf tum zinda ho!\" · views 196, shares 0, saves 0, comments 0, watched on average 3.3s of 60s (5%)\n- [family_bond] \"Solan By-Pass Ka 2 AM Dhaba — Part 1\" · hook: \"Barog tunnel ke paas car kabhi nahi pahunchi...\" · views 112, shares 0, saves 0, comments 0, watched on average 3.0s of 56s (5%)\n- [friends_dare] \"Shillong Hospital Ka 3 AM Live Stream — Part 1\" · hook: \"Screen par teen chehre the... par camera box char dikha raha tha.\" · views 119, shares 0, saves 0, comments 0, watched on average 2.0s of 60s (3%)\nStory-type average SCORES (a points score, not seconds; higher is better): {\"family_bond\": {\"n\": 13, \"avg\": 49.16}, \"lok_katha\": {\"n\": 12, \"avg\": 41.52}, \"village_secret\": {\"n\": 7, \"avg\": 28.6}, \"purani_haveli\": {\"n\": 4, \"avg\": 13.9}, \"friends_dare\": {\"n\": 7, \"avg\": 32.79}, \"shehar\": {\"n\": 5, \"avg\": 43.78}, \"safar\": {\"n\": 9, \"avg\": 18.85}, \"asli_jagah\": {\"n\": 4, \"avg\": 17.76}, \"rahasya\": {\"n\": 5, \"avg\": 22.35}}\nLessons:\n- Prioritize the 'family_bond' story type, as it yields the highest average score (49.16), while strictly avoiding 'purani_haveli' and 'safar' which perform poorly.\n- Use atmospheric, location-based hooks with specific times and settings (e.g., 'Devgad Ghat par raat do baje') to retain viewer attention longer, achieving up to 12.1 seconds average watch time.\n- Avoid overly complex or disjointed hooks like 'Is bus mein solah log nahi... sirf tum zinda ho!', which cause immediate drop-offs and low watch times (3.3s or less).\n- Keep total video duration tighter; extremely long videos (over 100 seconds) like 'Choti Line Ki Akhri Bus' suffer from very low completion rates (10%) despite decent initial engagement.",
+  "learnings": "Best performers:\n- [family_bond] \"Tezpur Hospital Ka 2:45 AM Call — Part 1\" · hook: \"Bhaiya!\" · views 138, shares 3, saves 0, comments 0, watched on average 6.9s of 59s (12%)\n- [family_bond] \"Devgad Ghat Ki Aakhri Auto — Part 1\" · hook: \"Devgad Ghat par raat do baje, saaya peeche pada tha...\" · views 150, shares 1, saves 1, comments 0, watched on average 8.1s of 64s (13%)\n- [family_bond] \"Choti Line Ki Akhri Bus — Part 1\" · hook: \"Raat ke dhai baje, Raniganj ki is sunsaan sadak par...\" · views 147, shares 0, saves 0, comments 0, watched on average 12.1s of 117s (10%)\nWeakest performers:\n- [safar] \"Satpura Ghat Ki 3 AM Bus — Part 1\" · hook: \"Is bus mein solah log nahi... sirf tum zinda ho!\" · views 196, shares 0, saves 0, comments 0, watched on average 3.3s of 60s (5%)\n- [family_bond] \"Solan By-Pass Ka 2 AM Dhaba — Part 1\" · hook: \"Barog tunnel ke paas car kabhi nahi pahunchi...\" · views 112, shares 0, saves 0, comments 0, watched on average 3.0s of 56s (5%)\n- [friends_dare] \"Shillong Hospital Ka 3 AM Live Stream — Part 1\" · hook: \"Screen par teen chehre the... par camera box char dikha raha tha.\" · views 119, shares 0, saves 0, comments 0, watched on average 2.0s of 60s (3%)\nStory-type average SCORES (a points score, not seconds; higher is better): {\"family_bond\": {\"n\": 13, \"avg\": 49.16}, \"lok_katha\": {\"n\": 12, \"avg\": 41.52}, \"village_secret\": {\"n\": 8, \"avg\": 26.41}, \"purani_haveli\": {\"n\": 4, \"avg\": 13.9}, \"friends_dare\": {\"n\": 7, \"avg\": 32.79}, \"shehar\": {\"n\": 5, \"avg\": 43.78}, \"safar\": {\"n\": 9, \"avg\": 18.85}, \"asli_jagah\": {\"n\": 4, \"avg\": 17.76}, \"rahasya\": {\"n\": 5, \"avg\": 22.31}}\nLessons:\n- Prioritize 'family_bond' storylines, as they achieve the highest average score (49.16) compared to weaker formats like 'purani_haveli' (13.9).\n- Keep hooks direct and atmospheric, such as specific time-and-place setups ('Raat ke dhai baje...'), which retain viewers longer (up to 12.1s) than overly complex riddles.\n- Avoid excessively long durations without early engagement, as reels over 60 seconds suffer severe drop-offs with average watch times falling below 13%.\n- Eliminate low-performing formats like 'safar' and 'purani_haveli' which fail to drive shares, saves, or watch time beyond 5%.",
   "format_scores": {
     "family_bond": {
       "n": 13,
@@ -4073,8 +4132,8 @@
       "avg": 41.52
     },
     "village_secret": {
-      "n": 7,
-      "avg": 28.6
+      "n": 8,
+      "avg": 26.41
     },
     "purani_haveli": {
       "n": 4,
@@ -4098,7 +4157,7 @@
     },
     "rahasya": {
       "n": 5,
-      "avg": 22.35
+      "avg": 22.31
     }
   },
   "series": null,
@@ -4169,26 +4228,16 @@
     "Mukteshwar Ki Amavas Rasoi",
     "Sawantwadi Wada Ki Amavas Kholi",
     "Agrasen Ki Baoli Ka 3 AM Reflection",
-    "Lambi Dehar Mines Ka 2 AM Call"
+    "Lambi Dehar Mines Ka 2 AM Call",
+    "Hitec City Ka 3 AM Shared Cab"
   ],
   "spend": {
     "month": "2026-12",
-    "usd": 0.9999
+    "usd": 1.0919
   },
   "last_voice_style": "narrator",
   "last_narrator_gender": "female",
   "story_log": [
-    {
-      "title": "Jalpa Gaon Ka Aakhri Kuan",
-      "format": "lok_katha",
-      "parts": 1,
-      "twist": "As the first light of dawn hits, Sunita looks down and realizes Dadi has no shadow left at all—Dadi was already a ghost who died three full moons ago just to ke",
-      "region": "Garhwal, Uttarakhand",
-      "setting": "A quiet, mist-covered mountain village in Garhwal with mud-and-brick homes, an ancient peepal tree, and a lonely stone kuan at 2:15 AM.",
-      "entity": "Chudail / Spirit of the Old Kuan",
-      "protagonist": "Sunita, 21, newly-wed bahu protecting her family",
-      "emotion": "Grandmother's selfless protective love and agonizing sacrifice"
-    },
     {
       "title": "Bhojpur Ka Ulti Chhaya Peepal",
       "format": "lok_katha",
@@ -4617,12 +4666,23 @@
       "entity": "The Mine Echo (Spirits of trapped miners mocking human voices)",
       "protagonist": "Tanmay, 24, protective elder brother taking his quiet 16-year-old brother Samar on a road trip",
       "emotion": "Sibling protectiveness, escalating panic, and sudden terrifying horror"
+    },
+    {
+      "title": "Hitec City Ka 3 AM Shared Cab",
+      "format": "shehar",
+      "parts": 1,
+      "twist": "The passenger up front isn't a sleeping co-worker—it's a prop dressed in Sneha's misplaced office jacket and badge, proving the driver had targeted her and plan",
+      "region": "Telangana (Hyderabad)",
+      "setting": "A dimly lit, air-conditioned shared cab driving through the silent, glass-facade IT corridor of Hitec City at 3 AM.",
+      "entity": "Living person's crime / The Simulated Passenger (Digital identity theft turned physical trap)",
+      "protagonist": "Sneha, 23, exhausted junior techie returning from her first night shift",
+      "emotion": "Isolation, urban paranoia, and sudden claustrophobia"
     }
   ],
   "followers": 1,
   "format_block": {
-    "format": "asli_jagah",
-    "target": 2
+    "format": "shehar",
+    "target": 3
   },
   "ig_token": {
     "hash": "08dcf1e8582f",
@@ -4634,11 +4694,11 @@
   },
   "cf_day": {
     "date": "2026-12-04",
-    "used": 4130
+    "used": 8252
   },
   "style_scores": {
     "illustrated": {
-      "n": 47,
+      "n": 48,
       "avg_watch_s": 7.4,
       "avg_reach": 127
     },
