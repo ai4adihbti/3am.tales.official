@@ -2620,7 +2620,7 @@
         "avg_watch_s": 3.3
       },
       "score": 5.68,
-      "metrics_at": "2026-12-04T03:37:56+00:00"
+      "metrics_at": "2026-12-05T03:54:36+00:00"
     },
     {
       "title": "Mandvi Highway Ki 2:30 AM Lift — Part 1",
@@ -2744,7 +2744,7 @@
         "avg_watch_s": 6.0
       },
       "score": 8.89,
-      "metrics_at": "2026-12-04T03:37:56+00:00"
+      "metrics_at": "2026-12-05T03:54:36+00:00"
     },
     {
       "title": "Palamau Ka Purana Mahua — Part 1",
@@ -2860,7 +2860,7 @@
         "avg_watch_s": 3.7
       },
       "score": 6.25,
-      "metrics_at": "2026-12-04T03:37:56+00:00"
+      "metrics_at": "2026-12-05T03:54:36+00:00"
     },
     {
       "title": "Kullu Ki 3 AM Flashlight — Part 1",
@@ -2980,7 +2980,7 @@
         "avg_watch_s": 2.0
       },
       "score": 3.43,
-      "metrics_at": "2026-12-04T03:37:56+00:00"
+      "metrics_at": "2026-12-05T03:54:36+00:00"
     },
     {
       "title": "Osian Stepwell Ka 3 AM Flashlight — Part 1",
@@ -3100,7 +3100,7 @@
         "avg_watch_s": 6.7
       },
       "score": 27.14,
-      "metrics_at": "2026-12-04T03:37:56+00:00"
+      "metrics_at": "2026-12-05T03:54:36+00:00"
     },
     {
       "title": "Purulia Express Ka 2:15 AM Dabba — Part 1",
@@ -3216,7 +3216,7 @@
         "avg_watch_s": 5.7
       },
       "score": 18.78,
-      "metrics_at": "2026-12-04T03:37:56+00:00"
+      "metrics_at": "2026-12-05T03:54:36+00:00"
     },
     {
       "title": "Ratnagiri Ka 3 AM Kuan — Part 1",
@@ -3334,7 +3334,7 @@
         "avg_watch_s": 6.0
       },
       "score": 91.66,
-      "metrics_at": "2026-12-04T03:37:56+00:00"
+      "metrics_at": "2026-12-05T03:54:36+00:00"
     },
     {
       "title": "Khed Shivapur Ka 2 AM Tel-Diya — Part 1",
@@ -3452,7 +3452,7 @@
         "avg_watch_s": 7.1
       },
       "score": 20.92,
-      "metrics_at": "2026-12-04T03:37:56+00:00"
+      "metrics_at": "2026-12-05T03:54:36+00:00"
     },
     {
       "title": "Murshidabad Bari Ka 2:15 AM Aina — Part 1",
@@ -3563,7 +3563,7 @@
         "avg_watch_s": 5.6
       },
       "score": 43.08,
-      "metrics_at": "2026-12-04T03:37:56+00:00"
+      "metrics_at": "2026-12-05T03:54:36+00:00"
     },
     {
       "title": "Solan By-Pass Ka 2 AM Dhaba — Part 1",
@@ -3683,7 +3683,7 @@
         "avg_watch_s": 9.2
       },
       "score": 28.71,
-      "metrics_at": "2026-12-04T03:37:56+00:00"
+      "metrics_at": "2026-12-05T03:54:36+00:00"
     },
     {
       "title": "Guwahati Post Office Ka 3 AM Parcel — Part 1",
@@ -3802,7 +3802,7 @@
         "avg_watch_s": 5.6
       },
       "score": 11.19,
-      "metrics_at": "2026-12-04T03:37:56+00:00"
+      "metrics_at": "2026-12-05T03:54:36+00:00"
     },
     {
       "title": "Gaya Junction Ka 3:00 AM WhatsApp Message — Part 1",
@@ -3920,7 +3920,7 @@
         "avg_watch_s": 7.4
       },
       "score": 41.73,
-      "metrics_at": "2026-12-04T03:37:56+00:00"
+      "metrics_at": "2026-12-05T03:54:36+00:00"
     },
     {
       "title": "Sawantwadi Wada Ki Amavas Kholi — Part 1",
@@ -4023,7 +4023,19 @@
       "permalink": "https://www.instagram.com/reel/Dgfc1-Ot-X5/",
       "posted_at": "2026-12-03T15:47:08+00:00",
       "youtube_id": "f4yBoqj6fgo",
-      "youtube_url": "https://youtube.com/shorts/f4yBoqj6fgo"
+      "youtube_url": "https://youtube.com/shorts/f4yBoqj6fgo",
+      "metrics": {
+        "views": 114,
+        "reach": 97,
+        "likes": 0,
+        "comments": 0,
+        "shares": 0,
+        "saved": 0,
+        "total_interactions": 0,
+        "avg_watch_s": 6.2
+      },
+      "score": 13.37,
+      "metrics_at": "2026-12-05T03:54:36+00:00"
     },
     {
       "title": "Lambi Dehar Mines Ka 2 AM Call — Part 1",
@@ -4118,10 +4130,58 @@
       "posted_at": "2026-12-04T15:47:10+00:00",
       "youtube_id": "dUiG3KoZg3g",
       "youtube_url": "https://youtube.com/shorts/dUiG3KoZg3g"
+    },
+    {
+      "title": "Kanpur Blood Bank Ka 3 AM Register — Part 1",
+      "series_title": "Kanpur Blood Bank Ka 3 AM Register",
+      "series_id": "20261205-kanpur-blood-bank-ka-3-am-register",
+      "part": 1,
+      "total_parts": 1,
+      "format": "shehar",
+      "hook": "Agar raat teen baje hospital register mein apna naam dikhe...",
+      "critic_score": 78,
+      "voice_engine": "gemini",
+      "images": [
+        "cloudflare"
+      ],
+      "duration_s": 59.928,
+      "file": "reel-20261205-035435.mp4",
+      "caption": "Kanpur blood bank ka 3 AM raaz | Bhoot ki kahani | Hindi horror story\n\nTum khud ki handwriting mein entry dekhte toh kya karte? 👀\n\nYe reel us dost ko bhejo jo akeli night shift karta hai\nRoz 1 PM aur 9 PM nayi darawni kahani 🕯️ Follow karo\n\n(kalpanik kahani)\n.\n.\n#darawnikahani #hindistory #horrorstories #bhootiyakahani #hindihorrorstory #kanpurdiaries #raathorrore",
+      "qa": {
+        "ok": true,
+        "errors": [],
+        "warnings": [],
+        "duration_s": 60.0,
+        "loudness_lufs": -14.4,
+        "voice_engine": "gemini",
+        "image_providers": [
+          "cloudflare"
+        ],
+        "redrawn": [
+          "I9",
+          "I3",
+          "I7",
+          "I9",
+          "I7"
+        ],
+        "gemini_images": 0,
+        "gpu_motion_clips": 0,
+        "modal_usd": 0.0,
+        "cloudflare_neurons": 4136,
+        "hq_images": 0,
+        "est_cost_usd": 0.093,
+        "month_spend_usd": 1.18
+      },
+      "style": "illustrated",
+      "media_id": "18110549741198481",
+      "permalink": "https://www.instagram.com/reel/DgjvduTT1oZ/",
+      "posted_at": "2026-12-05T07:47:11+00:00",
+      "youtube_id": "HBlHsTQ2cRE",
+      "youtube_url": "https://youtube.com/shorts/HBlHsTQ2cRE"
     }
   ],
   "used_video_ids": [],
-  "learnings": "Best performers:\n- [family_bond] \"Tezpur Hospital Ka 2:45 AM Call — Part 1\" · hook: \"Bhaiya!\" · views 138, shares 3, saves 0, comments 0, watched on average 6.9s of 59s (12%)\n- [family_bond] \"Devgad Ghat Ki Aakhri Auto — Part 1\" · hook: \"Devgad Ghat par raat do baje, saaya peeche pada tha...\" · views 150, shares 1, saves 1, comments 0, watched on average 8.1s of 64s (13%)\n- [family_bond] \"Choti Line Ki Akhri Bus — Part 1\" · hook: \"Raat ke dhai baje, Raniganj ki is sunsaan sadak par...\" · views 147, shares 0, saves 0, comments 0, watched on average 12.1s of 117s (10%)\nWeakest performers:\n- [safar] \"Satpura Ghat Ki 3 AM Bus — Part 1\" · hook: \"Is bus mein solah log nahi... sirf tum zinda ho!\" · views 196, shares 0, saves 0, comments 0, watched on average 3.3s of 60s (5%)\n- [family_bond] \"Solan By-Pass Ka 2 AM Dhaba — Part 1\" · hook: \"Barog tunnel ke paas car kabhi nahi pahunchi...\" · views 112, shares 0, saves 0, comments 0, watched on average 3.0s of 56s (5%)\n- [friends_dare] \"Shillong Hospital Ka 3 AM Live Stream — Part 1\" · hook: \"Screen par teen chehre the... par camera box char dikha raha tha.\" · views 119, shares 0, saves 0, comments 0, watched on average 2.0s of 60s (3%)\nStory-type average SCORES (a points score, not seconds; higher is better): {\"family_bond\": {\"n\": 13, \"avg\": 49.16}, \"lok_katha\": {\"n\": 12, \"avg\": 41.52}, \"village_secret\": {\"n\": 8, \"avg\": 26.41}, \"purani_haveli\": {\"n\": 4, \"avg\": 13.9}, \"friends_dare\": {\"n\": 7, \"avg\": 32.79}, \"shehar\": {\"n\": 5, \"avg\": 43.78}, \"safar\": {\"n\": 9, \"avg\": 18.85}, \"asli_jagah\": {\"n\": 4, \"avg\": 17.76}, \"rahasya\": {\"n\": 5, \"avg\": 22.31}}\nLessons:\n- Prioritize 'family_bond' storylines, as they achieve the highest average score (49.16) compared to weaker formats like 'purani_haveli' (13.9).\n- Keep hooks direct and atmospheric, such as specific time-and-place setups ('Raat ke dhai baje...'), which retain viewers longer (up to 12.1s) than overly complex riddles.\n- Avoid excessively long durations without early engagement, as reels over 60 seconds suffer severe drop-offs with average watch times falling below 13%.\n- Eliminate low-performing formats like 'safar' and 'purani_haveli' which fail to drive shares, saves, or watch time beyond 5%.",
+  "learnings": "Best performers:\n- [family_bond] \"Tezpur Hospital Ka 2:45 AM Call — Part 1\" · hook: \"Bhaiya!\" · views 138, shares 3, saves 0, comments 0, watched on average 6.9s of 59s (12%)\n- [family_bond] \"Devgad Ghat Ki Aakhri Auto — Part 1\" · hook: \"Devgad Ghat par raat do baje, saaya peeche pada tha...\" · views 150, shares 1, saves 1, comments 0, watched on average 8.1s of 64s (13%)\n- [family_bond] \"Choti Line Ki Akhri Bus — Part 1\" · hook: \"Raat ke dhai baje, Raniganj ki is sunsaan sadak par...\" · views 147, shares 0, saves 0, comments 0, watched on average 12.1s of 117s (10%)\nWeakest performers:\n- [safar] \"Satpura Ghat Ki 3 AM Bus — Part 1\" · hook: \"Is bus mein solah log nahi... sirf tum zinda ho!\" · views 196, shares 0, saves 0, comments 0, watched on average 3.3s of 60s (5%)\n- [family_bond] \"Solan By-Pass Ka 2 AM Dhaba — Part 1\" · hook: \"Barog tunnel ke paas car kabhi nahi pahunchi...\" · views 112, shares 0, saves 0, comments 0, watched on average 3.0s of 56s (5%)\n- [friends_dare] \"Shillong Hospital Ka 3 AM Live Stream — Part 1\" · hook: \"Screen par teen chehre the... par camera box char dikha raha tha.\" · views 119, shares 0, saves 0, comments 0, watched on average 2.0s of 60s (3%)\nStory-type average SCORES (a points score, not seconds; higher is better): {\"family_bond\": {\"n\": 13, \"avg\": 49.16}, \"lok_katha\": {\"n\": 12, \"avg\": 41.52}, \"village_secret\": {\"n\": 8, \"avg\": 26.41}, \"purani_haveli\": {\"n\": 4, \"avg\": 13.9}, \"friends_dare\": {\"n\": 7, \"avg\": 32.79}, \"shehar\": {\"n\": 5, \"avg\": 43.78}, \"safar\": {\"n\": 9, \"avg\": 18.85}, \"asli_jagah\": {\"n\": 5, \"avg\": 16.88}, \"rahasya\": {\"n\": 5, \"avg\": 22.31}}\nLessons:\n- Prioritize the 'family_bond' story type, as it achieves the highest average score (49.16) compared to weaker formats like 'purani_haveli' (13.9).\n- Keep hooks direct and urgent with personal dialogue or immediate danger (e.g., 'Bhaiya!' or specific time/location setups) to retain viewers past the initial 3 seconds.\n- Avoid overly complex or slow-burn hooks (like 'Screen par teen chehre the...'), which result in abysmal watch times under 3 seconds (3% retention).\n- Reduce overall reel duration or improve mid-video pacing, as current retention drops drastically below 13% on videos over 50 seconds.",
   "format_scores": {
     "family_bond": {
       "n": 13,
@@ -4152,8 +4212,8 @@
       "avg": 18.85
     },
     "asli_jagah": {
-      "n": 4,
-      "avg": 17.76
+      "n": 5,
+      "avg": 16.88
     },
     "rahasya": {
       "n": 5,
@@ -4229,26 +4289,16 @@
     "Sawantwadi Wada Ki Amavas Kholi",
     "Agrasen Ki Baoli Ka 3 AM Reflection",
     "Lambi Dehar Mines Ka 2 AM Call",
-    "Hitec City Ka 3 AM Shared Cab"
+    "Hitec City Ka 3 AM Shared Cab",
+    "Kanpur Blood Bank Ka 3 AM Register"
   ],
   "spend": {
     "month": "2026-12",
-    "usd": 1.0919
+    "usd": 1.1847
   },
   "last_voice_style": "narrator",
   "last_narrator_gender": "female",
   "story_log": [
-    {
-      "title": "Bhojpur Ka Ulti Chhaya Peepal",
-      "format": "lok_katha",
-      "parts": 1,
-      "twist": "Radha saved her brother's life, but by handing over the water pot voluntarily, she took the entity's place under the tree—her shadow now stays anchored to the P",
-      "region": "Saran District, Bihar",
-      "setting": "A moonlit village lane of mud-and-brick houses in Saran, Bihar, surrounded by swaying mustard fields, an ancient hollow Peepal tree, and an old stone kuan at 2:30 AM.",
-      "entity": "Nishi Chhaya / Pichhal-Pairi of the Peepal tree",
-      "protagonist": "Radha, 18, elder sister",
-      "emotion": "Deep sibling protective love and agonizing self-sacrifice"
-    },
     {
       "title": "Jalpaiguri Factory Ki 3 AM Counting",
       "format": "friends_dare",
@@ -4677,6 +4727,17 @@
       "entity": "Living person's crime / The Simulated Passenger (Digital identity theft turned physical trap)",
       "protagonist": "Sneha, 23, exhausted junior techie returning from her first night shift",
       "emotion": "Isolation, urban paranoia, and sudden claustrophobia"
+    },
+    {
+      "title": "Kanpur Blood Bank Ka 3 AM Register",
+      "format": "shehar",
+      "parts": 1,
+      "twist": "The CCTV footage shows her body dying hours ago in the casualty ward, while her current hands hold the blood bag meant for her brother's emergency surgery.",
+      "region": "Uttar Pradesh (Kanpur)",
+      "setting": "A cold, flickering basement blood bank of a 70-year-old government hospital in Kanpur at 3:00 AM.",
+      "entity": "The Perpetual Duty / Ghost Technician",
+      "protagonist": "Shivani, 22, a dedicated lab technician working double night shifts to support her family",
+      "emotion": "Dread, sisterly devotion, and heartbreaking self-realization"
     }
   ],
   "followers": 1,
@@ -4693,14 +4754,14 @@
     "usd": 0.0
   },
   "cf_day": {
-    "date": "2026-12-04",
-    "used": 8252
+    "date": "2026-12-05",
+    "used": 4136
   },
   "style_scores": {
     "illustrated": {
-      "n": 48,
+      "n": 49,
       "avg_watch_s": 7.4,
-      "avg_reach": 127
+      "avg_reach": 126
     },
     "cinematic": {
       "n": 3,
