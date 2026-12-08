@@ -2980,7 +2980,7 @@
         "avg_watch_s": 2.0
       },
       "score": 3.43,
-      "metrics_at": "2026-12-07T03:54:40+00:00"
+      "metrics_at": "2026-12-08T03:12:13+00:00"
     },
     {
       "title": "Osian Stepwell Ka 3 AM Flashlight — Part 1",
@@ -3100,7 +3100,7 @@
         "avg_watch_s": 6.7
       },
       "score": 27.14,
-      "metrics_at": "2026-12-07T03:54:40+00:00"
+      "metrics_at": "2026-12-08T03:12:13+00:00"
     },
     {
       "title": "Purulia Express Ka 2:15 AM Dabba — Part 1",
@@ -3216,7 +3216,7 @@
         "avg_watch_s": 5.7
       },
       "score": 18.78,
-      "metrics_at": "2026-12-07T03:54:40+00:00"
+      "metrics_at": "2026-12-08T03:12:13+00:00"
     },
     {
       "title": "Ratnagiri Ka 3 AM Kuan — Part 1",
@@ -3334,7 +3334,7 @@
         "avg_watch_s": 6.0
       },
       "score": 91.66,
-      "metrics_at": "2026-12-07T03:54:40+00:00"
+      "metrics_at": "2026-12-08T03:12:13+00:00"
     },
     {
       "title": "Khed Shivapur Ka 2 AM Tel-Diya — Part 1",
@@ -3452,7 +3452,7 @@
         "avg_watch_s": 7.1
       },
       "score": 20.92,
-      "metrics_at": "2026-12-07T03:54:40+00:00"
+      "metrics_at": "2026-12-08T03:12:13+00:00"
     },
     {
       "title": "Murshidabad Bari Ka 2:15 AM Aina — Part 1",
@@ -3563,7 +3563,7 @@
         "avg_watch_s": 5.6
       },
       "score": 43.08,
-      "metrics_at": "2026-12-07T03:54:40+00:00"
+      "metrics_at": "2026-12-08T03:12:13+00:00"
     },
     {
       "title": "Solan By-Pass Ka 2 AM Dhaba — Part 1",
@@ -3683,7 +3683,7 @@
         "avg_watch_s": 9.2
       },
       "score": 28.71,
-      "metrics_at": "2026-12-07T03:54:40+00:00"
+      "metrics_at": "2026-12-08T03:12:13+00:00"
     },
     {
       "title": "Guwahati Post Office Ka 3 AM Parcel — Part 1",
@@ -3802,7 +3802,7 @@
         "avg_watch_s": 5.6
       },
       "score": 11.19,
-      "metrics_at": "2026-12-07T03:54:40+00:00"
+      "metrics_at": "2026-12-08T03:12:13+00:00"
     },
     {
       "title": "Gaya Junction Ka 3:00 AM WhatsApp Message — Part 1",
@@ -3920,7 +3920,7 @@
         "avg_watch_s": 7.4
       },
       "score": 41.73,
-      "metrics_at": "2026-12-07T03:54:40+00:00"
+      "metrics_at": "2026-12-08T03:12:13+00:00"
     },
     {
       "title": "Sawantwadi Wada Ki Amavas Kholi — Part 1",
@@ -4035,7 +4035,7 @@
         "avg_watch_s": 6.2
       },
       "score": 13.37,
-      "metrics_at": "2026-12-07T03:54:40+00:00"
+      "metrics_at": "2026-12-08T03:12:13+00:00"
     },
     {
       "title": "Lambi Dehar Mines Ka 2 AM Call — Part 1",
@@ -4153,7 +4153,7 @@
         "avg_watch_s": 8.1
       },
       "score": 28.52,
-      "metrics_at": "2026-12-07T03:54:40+00:00"
+      "metrics_at": "2026-12-08T03:12:13+00:00"
     },
     {
       "title": "Kanpur Blood Bank Ka 3 AM Register — Part 1",
@@ -4273,7 +4273,7 @@
         "avg_watch_s": 4.1
       },
       "score": 15.81,
-      "metrics_at": "2026-12-07T03:54:40+00:00"
+      "metrics_at": "2026-12-08T03:12:13+00:00"
     },
     {
       "title": "Chambal Ravines Ki 2:30 AM Selfie — Part 1",
@@ -4485,10 +4485,55 @@
       "posted_at": "2026-12-07T16:45:24+00:00",
       "youtube_id": "0mGI87MkVtk",
       "youtube_url": "https://youtube.com/shorts/0mGI87MkVtk"
+    },
+    {
+      "title": "Kuldhara Ka 12 AM Raaz — Part 1",
+      "series_title": "Kuldhara Ka 12 AM Raaz",
+      "series_id": "20261208-kuldhara-ka-12-am-raaz",
+      "part": 1,
+      "total_parts": 1,
+      "format": "asli_jagah",
+      "hook": "Raat ke barah baje, us khidki se kisne dekha?",
+      "critic_score": 83,
+      "voice_engine": "gemini",
+      "images": [
+        "cloudflare"
+      ],
+      "duration_s": 64.577,
+      "file": "reel-20261208-031213.mp4",
+      "caption": "Kuldhara ka sach | Bhoot ki kahani | Hindi horror story\n\nRaat ke 12 baje anjaan call aaye toh phone uthaoge ya nahi? 👀\n\nYe reel us dost ko bhejo jo akela ghoomne ka shaukeen hai\nRoz 1 PM aur 9 PM nayi darawni kahani 🕯️ Follow karo\n\n(kalpanik kahani)\n.\n.\n#darawnikahani #hindistory #horrorstories #bhootiyakahani #hindihorrorstory #kuldhara #raaz",
+      "qa": {
+        "ok": true,
+        "errors": [],
+        "warnings": [],
+        "duration_s": 64.6,
+        "loudness_lufs": -14.3,
+        "voice_engine": "gemini",
+        "image_providers": [
+          "cloudflare"
+        ],
+        "redrawn": [
+          "I6",
+          "I6"
+        ],
+        "gemini_images": 0,
+        "gpu_motion_clips": 0,
+        "modal_usd": 0.0,
+        "cloudflare_neurons": 3771,
+        "hq_images": 0,
+        "est_cost_usd": 0.094,
+        "month_spend_usd": 2.19
+      },
+      "style": "illustrated",
+      "media_id": "18081852266776751",
+      "permalink": "https://www.instagram.com/reel/Dgrdz9iAp3O/",
+      "posted_at": "2026-12-08T07:47:09+00:00",
+      "youtube_id": "f9jpb9isFoY",
+      "youtube_url": "https://youtube.com/shorts/f9jpb9isFoY"
     }
   ],
   "used_video_ids": [],
-  "learnings": "Best performers:\n- [family_bond] \"Tezpur Hospital Ka 2:45 AM Call — Part 1\" · hook: \"Bhaiya!\" · views 138, shares 3, saves 0, comments 0, watched on average 6.9s of 59s (12%)\n- [family_bond] \"Devgad Ghat Ki Aakhri Auto — Part 1\" · hook: \"Devgad Ghat par raat do baje, saaya peeche pada tha...\" · views 150, shares 1, saves 1, comments 0, watched on average 8.1s of 64s (13%)\n- [family_bond] \"Choti Line Ki Akhri Bus — Part 1\" · hook: \"Raat ke dhai baje, Raniganj ki is sunsaan sadak par...\" · views 147, shares 0, saves 0, comments 0, watched on average 12.1s of 117s (10%)\nWeakest performers:\n- [safar] \"Satpura Ghat Ki 3 AM Bus — Part 1\" · hook: \"Is bus mein solah log nahi... sirf tum zinda ho!\" · views 196, shares 0, saves 0, comments 0, watched on average 3.3s of 60s (5%)\n- [family_bond] \"Solan By-Pass Ka 2 AM Dhaba — Part 1\" · hook: \"Barog tunnel ke paas car kabhi nahi pahunchi...\" · views 112, shares 0, saves 0, comments 0, watched on average 3.0s of 56s (5%)\n- [friends_dare] \"Shillong Hospital Ka 3 AM Live Stream — Part 1\" · hook: \"Screen par teen chehre the... par camera box char dikha raha tha.\" · views 119, shares 0, saves 0, comments 0, watched on average 2.0s of 60s (3%)\nStory-type average SCORES (a points score, not seconds; higher is better): {\"family_bond\": {\"n\": 13, \"avg\": 49.16}, \"lok_katha\": {\"n\": 12, \"avg\": 41.52}, \"village_secret\": {\"n\": 8, \"avg\": 26.41}, \"purani_haveli\": {\"n\": 4, \"avg\": 13.9}, \"friends_dare\": {\"n\": 9, \"avg\": 29.99}, \"shehar\": {\"n\": 8, \"avg\": 38.73}, \"safar\": {\"n\": 9, \"avg\": 18.85}, \"asli_jagah\": {\"n\": 6, \"avg\": 15.12}, \"rahasya\": {\"n\": 5, \"avg\": 22.31}}\nLessons:\n- Lean into the 'family_bond' and 'shehar' story types, as they yield the highest engagement scores (averaging 49.16 and 38.73 respectively), while entirely avoiding 'purani_haveli' and 'asli_jagah' which perform poorly.\n- Keep hooks direct, urgent, and narrative-driven like 'Bhaiya!' or setting a specific eerie location immediately; overly complex or confusing hooks cause massive drop-offs within the first 3 seconds.\n- Drastically reduce overall video length or improve pacing; current retention is critically low (averaging 3% to 13% watch time), indicating that long runtimes (over 50 seconds) severely hurt algorithmic push on Instagram and YouTube.\n- Prioritize emotional stakes involving close relationships ('family_bond') over abstract scares or dares, as these formats generate marginally better shares and longer average watch times.",
+  "learnings": "Best performers:\n- [family_bond] \"Tezpur Hospital Ka 2:45 AM Call — Part 1\" · hook: \"Bhaiya!\" · views 138, shares 3, saves 0, comments 0, watched on average 6.9s of 59s (12%)\n- [family_bond] \"Devgad Ghat Ki Aakhri Auto — Part 1\" · hook: \"Devgad Ghat par raat do baje, saaya peeche pada tha...\" · views 150, shares 1, saves 1, comments 0, watched on average 8.1s of 64s (13%)\n- [family_bond] \"Choti Line Ki Akhri Bus — Part 1\" · hook: \"Raat ke dhai baje, Raniganj ki is sunsaan sadak par...\" · views 147, shares 0, saves 0, comments 0, watched on average 12.1s of 117s (10%)\nWeakest performers:\n- [safar] \"Satpura Ghat Ki 3 AM Bus — Part 1\" · hook: \"Is bus mein solah log nahi... sirf tum zinda ho!\" · views 196, shares 0, saves 0, comments 0, watched on average 3.3s of 60s (5%)\n- [family_bond] \"Solan By-Pass Ka 2 AM Dhaba — Part 1\" · hook: \"Barog tunnel ke paas car kabhi nahi pahunchi...\" · views 112, shares 0, saves 0, comments 0, watched on average 3.0s of 56s (5%)\n- [friends_dare] \"Shillong Hospital Ka 3 AM Live Stream — Part 1\" · hook: \"Screen par teen chehre the... par camera box char dikha raha tha.\" · views 119, shares 0, saves 0, comments 0, watched on average 2.0s of 60s (3%)\nStory-type average SCORES (a points score, not seconds; higher is better): {\"family_bond\": {\"n\": 13, \"avg\": 49.16}, \"lok_katha\": {\"n\": 12, \"avg\": 41.52}, \"village_secret\": {\"n\": 8, \"avg\": 26.41}, \"purani_haveli\": {\"n\": 4, \"avg\": 13.9}, \"friends_dare\": {\"n\": 9, \"avg\": 29.99}, \"shehar\": {\"n\": 8, \"avg\": 38.73}, \"safar\": {\"n\": 9, \"avg\": 18.85}, \"asli_jagah\": {\"n\": 6, \"avg\": 15.12}, \"rahasya\": {\"n\": 5, \"avg\": 22.31}}\nLessons:\n- Prioritize 'family_bond' as the core story-type, as it achieves the highest average score (49.16), significantly outperforming settings like 'purani_haveli' and 'asli_jagah'.\n- Use direct, urgent, and personal hooks like 'Bhaiya!' or specific location-based time markers ('Devgad Ghat par raat do baje') to retain viewers past the 8-second mark, compared to abstract or overly complex hooks that drop watch time to under 3 seconds.\n- Keep total video duration shorter or improve pacing, as current runtimes over 56 seconds suffer from very low completion rates (10-13% max watch time), signaling that long formats lose audience attention quickly.\n- Avoid weak story formats like 'purani_haveli' and 'safar', which show poor engagement scores (13.9 and 18.85) and fail to drive crucial shares or saves.",
   "format_scores": {
     "family_bond": {
       "n": 13,
@@ -4602,26 +4647,16 @@
     "Chambal Ravines Ki 2:30 AM Selfie",
     "Alappuzha Backwaters Ka 2:15 AM Shikara",
     "Bhangarh Fort Ka 6:05 PM Ticket",
-    "Shaniwar Wada Ka 12:01 AM Time Slip"
+    "Shaniwar Wada Ka 12:01 AM Time Slip",
+    "Kuldhara Ka 12 AM Raaz"
   ],
   "spend": {
     "month": "2026-12",
-    "usd": 2.0931
+    "usd": 2.1869
   },
   "last_voice_style": "narrator",
   "last_narrator_gender": "female",
   "story_log": [
-    {
-      "title": "Alappuzha Ka 2 AM Wedding Photo",
-      "format": "family_bond",
-      "parts": 1,
-      "twist": "The real Kavya is still waiting at the temple across the river; the woman lying next to him on the bed slowly opens her eyes, whispering the exact broken vow he",
-      "region": "Kerala (Backwaters, Alappuzha)",
-      "setting": "An old wooden ancestral home (Tharavadu) near silent, dark backwaters during a power outage at 2:00 AM.",
-      "entity": "Yaksha / Shadow of a Broken Vow",
-      "protagonist": "Anand, 26, newly married groom",
-      "emotion": "Guilt, sudden realization, and inescapable supernatural retribution"
-    },
     {
       "title": "Fazilka Ki 2:15 AM Rasoi",
       "format": "family_bond",
@@ -5050,6 +5085,17 @@
       "entity": "time‑slip to 1761 when the fort caught fire",
       "protagonist": "Riya, 21, female, college student (with friend Sameer, 22)",
       "emotion": "friendship tension and primal fear of being trapped forever"
+    },
+    {
+      "title": "Kuldhara Ka 12 AM Raaz",
+      "format": "asli_jagah",
+      "parts": 1,
+      "twist": "Meera samajh jaati hai ki woh khud hi Kuldhara ki pehli aatma hai, aur Riya ka call sirf ek jeevit insaan se aane wala aakhri sandesh hai.",
+      "region": "Rajasthan",
+      "setting": "Kuldhara abandoned village, sunset to midnight, sand dunes outskirts",
+      "entity": "the lingering spirit of a Paliwal girl cursed to roam",
+      "protagonist": "Meera, 19, college student, older sister",
+      "emotion": "sibling love mixed with guilt"
     }
   ],
   "followers": 1,
@@ -5066,8 +5112,8 @@
     "usd": 0.0
   },
   "cf_day": {
-    "date": "2026-12-07",
-    "used": 15369
+    "date": "2026-12-08",
+    "used": 3771
   },
   "style_scores": {
     "illustrated": {
