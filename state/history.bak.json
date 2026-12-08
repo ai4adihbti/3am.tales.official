@@ -3040,7 +3040,7 @@
         "avg_watch_s": 8.3
       },
       "score": 47.49,
-      "metrics_at": "2026-12-07T10:54:38+00:00"
+      "metrics_at": "2026-12-08T10:55:13+00:00"
     },
     {
       "title": "Mokama Ghat Ki 3:15 AM Bus — Part 1",
@@ -3158,7 +3158,7 @@
         "avg_watch_s": 13.2
       },
       "score": 18.92,
-      "metrics_at": "2026-12-07T10:54:38+00:00"
+      "metrics_at": "2026-12-08T10:55:13+00:00"
     },
     {
       "title": "Thar Express Ki 3 AM Mahfil — Part 1",
@@ -3276,7 +3276,7 @@
         "avg_watch_s": 6.5
       },
       "score": 45.27,
-      "metrics_at": "2026-12-07T10:54:38+00:00"
+      "metrics_at": "2026-12-08T10:55:13+00:00"
     },
     {
       "title": "Sonpur Ka 3 AM Handloom — Part 1",
@@ -3394,7 +3394,7 @@
         "avg_watch_s": 8.4
       },
       "score": 13.87,
-      "metrics_at": "2026-12-07T10:54:38+00:00"
+      "metrics_at": "2026-12-08T10:55:13+00:00"
     },
     {
       "title": "Bhopal Ki 2:30 AM Haveli — Part 1",
@@ -3506,7 +3506,7 @@
         "avg_watch_s": 4.7
       },
       "score": 15.22,
-      "metrics_at": "2026-12-07T10:54:38+00:00"
+      "metrics_at": "2026-12-08T10:55:13+00:00"
     },
     {
       "title": "Thrissur Ka 2:30 AM Snakeboat — Part 1",
@@ -3623,7 +3623,7 @@
         "avg_watch_s": 3.0
       },
       "score": 5.43,
-      "metrics_at": "2026-12-07T10:54:38+00:00"
+      "metrics_at": "2026-12-08T10:55:13+00:00"
     },
     {
       "title": "Bhoomi ki Raat ka Pyaar — Part 1",
@@ -3743,7 +3743,7 @@
         "avg_watch_s": 6.1
       },
       "score": 10.21,
-      "metrics_at": "2026-12-07T10:54:38+00:00"
+      "metrics_at": "2026-12-08T10:55:13+00:00"
     },
     {
       "title": "Bikaner Ka 2 AM Sangeet — Part 1",
@@ -3862,7 +3862,7 @@
         "avg_watch_s": 11.1
       },
       "score": 27.62,
-      "metrics_at": "2026-12-07T10:54:38+00:00"
+      "metrics_at": "2026-12-08T10:55:13+00:00"
     },
     {
       "title": "Mukteshwar Ki Amavas Rasoi — Part 1",
@@ -3978,7 +3978,7 @@
         "avg_watch_s": 5.7
       },
       "score": 11.08,
-      "metrics_at": "2026-12-07T10:54:38+00:00"
+      "metrics_at": "2026-12-08T10:55:13+00:00"
     },
     {
       "title": "Agrasen Ki Baoli Ka 3 AM Reflection — Part 1",
@@ -4094,7 +4094,7 @@
         "avg_watch_s": 3.7
       },
       "score": 6.29,
-      "metrics_at": "2026-12-07T10:54:38+00:00"
+      "metrics_at": "2026-12-08T10:55:13+00:00"
     },
     {
       "title": "Hitec City Ka 3 AM Shared Cab — Part 1",
@@ -4213,7 +4213,7 @@
         "avg_watch_s": 14.9
       },
       "score": 46.55,
-      "metrics_at": "2026-12-07T10:54:38+00:00"
+      "metrics_at": "2026-12-08T10:55:13+00:00"
     },
     {
       "title": "Salt Lake Sector V Ka 3:15 AM Pantry — Part 1",
@@ -4333,7 +4333,7 @@
         "avg_watch_s": 5.2
       },
       "score": 8.43,
-      "metrics_at": "2026-12-07T10:54:38+00:00"
+      "metrics_at": "2026-12-08T10:55:13+00:00"
     },
     {
       "title": "Alappuzha Backwaters Ka 2:15 AM Shikara — Part 1",
@@ -4437,7 +4437,19 @@
       "permalink": "https://www.instagram.com/reel/Dgo5BFFvPwq/",
       "posted_at": "2026-12-07T07:47:11+00:00",
       "youtube_id": "IFwsbICYXmw",
-      "youtube_url": "https://youtube.com/shorts/IFwsbICYXmw"
+      "youtube_url": "https://youtube.com/shorts/IFwsbICYXmw",
+      "metrics": {
+        "views": 73,
+        "reach": 64,
+        "likes": 1,
+        "comments": 0,
+        "shares": 0,
+        "saved": 1,
+        "total_interactions": 2,
+        "avg_watch_s": 6.2
+      },
+      "score": 65.33,
+      "metrics_at": "2026-12-08T10:55:13+00:00"
     },
     {
       "title": "Shaniwar Wada Ka 12:01 AM Time Slip — Part 1",
@@ -4530,10 +4542,58 @@
       "posted_at": "2026-12-08T07:47:09+00:00",
       "youtube_id": "f9jpb9isFoY",
       "youtube_url": "https://youtube.com/shorts/f9jpb9isFoY"
+    },
+    {
+      "title": "Mithila Ka Band Darwaza — Part 1",
+      "series_title": "Mithila Ka Band Darwaza",
+      "series_id": "20261208-mithila-ka-band-darwaza",
+      "part": 1,
+      "total_parts": 1,
+      "format": "village_secret",
+      "hook": "Nani ki locked kholi me koi bhoot nahi tha...",
+      "critic_score": 80,
+      "voice_engine": "gemini",
+      "images": [
+        "cloudflare"
+      ],
+      "duration_s": 53.301,
+      "file": "reel-20261208-105513.mp4",
+      "caption": "Dadi ka band darwaza aur ek bhayanak raaz | Bhoot ki kahani | Hindi horror story\n\nTum Amavasya ki raat hote toh yeh darwaza kholte ya nahi? 👀\n\nYe reel us dost ko bhejo jo bina soche har band darwaza khol deta hai\nRoz 1 PM aur 9 PM nayi darawni kahani 🕯️ Follow karo\n\n(kalpanik kahani)\n.\n.\n#darawnikahani #hindistory #horrorstories #bhootiyakahani #hindihorrorstory #banddarwaza #amavasya #mithila",
+      "qa": {
+        "ok": true,
+        "errors": [],
+        "warnings": [],
+        "duration_s": 53.4,
+        "loudness_lufs": -14.5,
+        "voice_engine": "gemini",
+        "image_providers": [
+          "cloudflare"
+        ],
+        "redrawn": [
+          "I6",
+          "I1",
+          "I10",
+          "I6",
+          "I10"
+        ],
+        "gemini_images": 0,
+        "gpu_motion_clips": 0,
+        "modal_usd": 0.0,
+        "cloudflare_neurons": 4346,
+        "hq_images": 0,
+        "est_cost_usd": 0.131,
+        "month_spend_usd": 2.32
+      },
+      "style": "illustrated",
+      "media_id": "18112106198296080",
+      "permalink": "https://www.instagram.com/reel/DgsUx58P8OU/",
+      "posted_at": "2026-12-08T15:47:16+00:00",
+      "youtube_id": "gDARx1TpnfU",
+      "youtube_url": "https://youtube.com/shorts/gDARx1TpnfU"
     }
   ],
   "used_video_ids": [],
-  "learnings": "Best performers:\n- [family_bond] \"Tezpur Hospital Ka 2:45 AM Call — Part 1\" · hook: \"Bhaiya!\" · views 138, shares 3, saves 0, comments 0, watched on average 6.9s of 59s (12%)\n- [family_bond] \"Devgad Ghat Ki Aakhri Auto — Part 1\" · hook: \"Devgad Ghat par raat do baje, saaya peeche pada tha...\" · views 150, shares 1, saves 1, comments 0, watched on average 8.1s of 64s (13%)\n- [family_bond] \"Choti Line Ki Akhri Bus — Part 1\" · hook: \"Raat ke dhai baje, Raniganj ki is sunsaan sadak par...\" · views 147, shares 0, saves 0, comments 0, watched on average 12.1s of 117s (10%)\nWeakest performers:\n- [safar] \"Satpura Ghat Ki 3 AM Bus — Part 1\" · hook: \"Is bus mein solah log nahi... sirf tum zinda ho!\" · views 196, shares 0, saves 0, comments 0, watched on average 3.3s of 60s (5%)\n- [family_bond] \"Solan By-Pass Ka 2 AM Dhaba — Part 1\" · hook: \"Barog tunnel ke paas car kabhi nahi pahunchi...\" · views 112, shares 0, saves 0, comments 0, watched on average 3.0s of 56s (5%)\n- [friends_dare] \"Shillong Hospital Ka 3 AM Live Stream — Part 1\" · hook: \"Screen par teen chehre the... par camera box char dikha raha tha.\" · views 119, shares 0, saves 0, comments 0, watched on average 2.0s of 60s (3%)\nStory-type average SCORES (a points score, not seconds; higher is better): {\"family_bond\": {\"n\": 13, \"avg\": 49.16}, \"lok_katha\": {\"n\": 12, \"avg\": 41.52}, \"village_secret\": {\"n\": 8, \"avg\": 26.41}, \"purani_haveli\": {\"n\": 4, \"avg\": 13.9}, \"friends_dare\": {\"n\": 9, \"avg\": 29.99}, \"shehar\": {\"n\": 8, \"avg\": 38.73}, \"safar\": {\"n\": 9, \"avg\": 18.85}, \"asli_jagah\": {\"n\": 6, \"avg\": 15.12}, \"rahasya\": {\"n\": 5, \"avg\": 22.31}}\nLessons:\n- Prioritize 'family_bond' as the core story-type, as it achieves the highest average score (49.16), significantly outperforming settings like 'purani_haveli' and 'asli_jagah'.\n- Use direct, urgent, and personal hooks like 'Bhaiya!' or specific location-based time markers ('Devgad Ghat par raat do baje') to retain viewers past the 8-second mark, compared to abstract or overly complex hooks that drop watch time to under 3 seconds.\n- Keep total video duration shorter or improve pacing, as current runtimes over 56 seconds suffer from very low completion rates (10-13% max watch time), signaling that long formats lose audience attention quickly.\n- Avoid weak story formats like 'purani_haveli' and 'safar', which show poor engagement scores (13.9 and 18.85) and fail to drive crucial shares or saves.",
+  "learnings": "Best performers:\n- [family_bond] \"Tezpur Hospital Ka 2:45 AM Call — Part 1\" · hook: \"Bhaiya!\" · views 138, shares 3, saves 0, comments 0, watched on average 6.9s of 59s (12%)\n- [family_bond] \"Devgad Ghat Ki Aakhri Auto — Part 1\" · hook: \"Devgad Ghat par raat do baje, saaya peeche pada tha...\" · views 150, shares 1, saves 1, comments 0, watched on average 8.1s of 64s (13%)\n- [family_bond] \"Choti Line Ki Akhri Bus — Part 1\" · hook: \"Raat ke dhai baje, Raniganj ki is sunsaan sadak par...\" · views 147, shares 0, saves 0, comments 0, watched on average 12.1s of 117s (10%)\nWeakest performers:\n- [safar] \"Satpura Ghat Ki 3 AM Bus — Part 1\" · hook: \"Is bus mein solah log nahi... sirf tum zinda ho!\" · views 196, shares 0, saves 0, comments 0, watched on average 3.3s of 60s (5%)\n- [family_bond] \"Solan By-Pass Ka 2 AM Dhaba — Part 1\" · hook: \"Barog tunnel ke paas car kabhi nahi pahunchi...\" · views 112, shares 0, saves 0, comments 0, watched on average 3.0s of 56s (5%)\n- [friends_dare] \"Shillong Hospital Ka 3 AM Live Stream — Part 1\" · hook: \"Screen par teen chehre the... par camera box char dikha raha tha.\" · views 119, shares 0, saves 0, comments 0, watched on average 2.0s of 60s (3%)\nStory-type average SCORES (a points score, not seconds; higher is better): {\"family_bond\": {\"n\": 13, \"avg\": 49.16}, \"lok_katha\": {\"n\": 12, \"avg\": 41.52}, \"village_secret\": {\"n\": 8, \"avg\": 26.41}, \"purani_haveli\": {\"n\": 4, \"avg\": 13.9}, \"friends_dare\": {\"n\": 9, \"avg\": 29.99}, \"shehar\": {\"n\": 8, \"avg\": 38.73}, \"safar\": {\"n\": 9, \"avg\": 18.85}, \"asli_jagah\": {\"n\": 7, \"avg\": 22.29}, \"rahasya\": {\"n\": 5, \"avg\": 22.31}}\nLessons:\n- Prioritize the 'family_bond' story type, as it clearly outperforms other formats with an average score of 49.16 compared to struggling formats like 'purani_haveli' at 13.9.\n- Keep hooks direct and urgent, but avoid overly abstract or confusing setups that drop watch time below 5% (such as the Shillong Hospital live stream hook).\n- Avoid making reels excessively long (over 60 seconds) when retention is low; top performers still suffered from steep drop-offs after 7-12 seconds.\n- Utilize specific, localized settings with late-night timestamps (e.g., Devgad Ghat at 2 AM, Tezpur Hospital) as they drive better average watch times (8 to 12 seconds) than generic or abstract hooks.",
   "format_scores": {
     "family_bond": {
       "n": 13,
@@ -4564,8 +4624,8 @@
       "avg": 18.85
     },
     "asli_jagah": {
-      "n": 6,
-      "avg": 15.12
+      "n": 7,
+      "avg": 22.29
     },
     "rahasya": {
       "n": 5,
@@ -4648,26 +4708,16 @@
     "Alappuzha Backwaters Ka 2:15 AM Shikara",
     "Bhangarh Fort Ka 6:05 PM Ticket",
     "Shaniwar Wada Ka 12:01 AM Time Slip",
-    "Kuldhara Ka 12 AM Raaz"
+    "Kuldhara Ka 12 AM Raaz",
+    "Mithila Ka Band Darwaza"
   ],
   "spend": {
     "month": "2026-12",
-    "usd": 2.1869
+    "usd": 2.3182
   },
   "last_voice_style": "narrator",
   "last_narrator_gender": "female",
   "story_log": [
-    {
-      "title": "Fazilka Ki 2:15 AM Rasoi",
-      "format": "family_bond",
-      "parts": 1,
-      "twist": "The figure behind her slowly sets the cup down and whispers in Karan's voice right next to her ear: 'Par maine toh darwaza kab ka khol diya...'",
-      "region": "Punjab (Fazilka rural border belt)",
-      "setting": "A dimly lit ancestral farmhouse kitchen during a thick midnight winter fog at 2:15 AM.",
-      "entity": "Chhal-Chhaya / Mimic of the Midnight Fog",
-      "protagonist": "Simran, 23, newly married bride",
-      "emotion": "Spouse intimacy turned into absolute terror and sudden realization"
-    },
     {
       "title": "Udaipur Ki 3 AM Aaina",
       "format": "rahasya",
@@ -5096,11 +5146,22 @@
       "entity": "the lingering spirit of a Paliwal girl cursed to roam",
       "protagonist": "Meera, 19, college student, older sister",
       "emotion": "sibling love mixed with guilt"
+    },
+    {
+      "title": "Mithila Ka Band Darwaza",
+      "format": "village_secret",
+      "parts": 1,
+      "twist": "Nani smiles tearfully and hands him the key; the curse required someone of the same bloodline to willingly break the lock so the ancestral hunger could transfer",
+      "region": "Bihar (Mithila region)",
+      "setting": "A 100-year-old ancestral courted home (Haveli) in Madhubani at 1:15 AM during a silent rainstorm.",
+      "entity": "Living person's secret / Passed-on Curse (The Amavas Locked Door)",
+      "protagonist": "Aarav, 22, male, engineering student visiting his grandmother (Nani)",
+      "emotion": "Guilt and betrayal mixed with creeping terror"
     }
   ],
   "followers": 1,
   "format_block": {
-    "format": "asli_jagah",
+    "format": "village_secret",
     "target": 3
   },
   "ig_token": {
@@ -5113,13 +5174,13 @@
   },
   "cf_day": {
     "date": "2026-12-08",
-    "used": 3771
+    "used": 8117
   },
   "style_scores": {
     "illustrated": {
-      "n": 55,
+      "n": 56,
       "avg_watch_s": 7.3,
-      "avg_reach": 124
+      "avg_reach": 123
     },
     "cinematic": {
       "n": 3,
