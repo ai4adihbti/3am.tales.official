@@ -1,0 +1,21 @@
+{
+ "hook": "Us puraani jeb mein bajta phone Aniket ka hi tha!",
+ "hook_text": "3 02 AM par kiska phone aaya?",
+ "critic": 77,
+ "feedback": "Solid psychological twist and tight pacing. Two minor refinements: 1) In Cut 16, replace the generic warning line ('kisi anjaan station par phone baje...') with an emotional sting that circles back to the mother's call or Aniket's realization to keep the gut-punch intact. 2) The character description notes Aniket has a modern smartphone, while the vintage coat has an old keypad phone—ensure Cut 1's hook visual makes it instantly clear it's a keypad phone ringing with his smartphone's tune so the paradox hooks instantly. LENGTH: about 71s; it must be 40-52s (roughly 80-104 spoken words).",
+ "lines": [
+  "Us puraani jeb mein bajta phone Aniket ka hi tha!",
+  "Jabki uske haath wala phone abhi Maa se juda tha.",
+  "Siliguri Junction ke veeraan waiting room mein raat ke teen baje sannaata pasra tha.",
+  "Aniket Darjeeling Mail ke intezaar mein akela baitha tha.",
+  "Tabhi screen jali, aur Maa ki kaapti awaaz aayi, 'Beta, tu nikla kya?'",
+  "Maa, main bas station par hi hoon... train late hai.",
+  "Magar tabhi kone mein tange ek puraane overcoat se wahi ringtone baji.",
+  "Coat ki jeb mein ek dhool bhara keypad phone baj raha tha.",
+  "Saath mein mila ek peela ticket... jis par unnees sau chauraanve ki tareekh thi.",
+  "Achanak peeche se boodhe attendant ne thandi chai aage badhaayi.",
+  "Har saal isi tareekh ko tu Maa ko call karta hai baabu... woh haadsa tees saal pehle ho gaya tha.",
+  "Aniket bench par baitha nahi tha... woh tees saal se isi intezaar mein atka tha.",
+  "Raat teen baje kisi anjaan station par phone baje, toh uthaana mat."
+ ]
+}
