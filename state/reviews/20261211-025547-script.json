@@ -1,0 +1,20 @@
+{
+ "hook": "Us ajnabi ladki ne Aditi ka ID card pehan liya!",
+ "hook_text": "Ajnabi ladki ne Aditi ka ID card pehan liya!",
+ "critic": 72,
+ "feedback": "Strong, atmospheric reel that nails the Koramangala tech-worker/PG dread. To push it higher: 1) In Cut 4, make Aditi's emotional anchor clearer in the spoken line (e.g., mention calling her mom or wanting to collapse after a 14-hour sprint) rather than just leaving the photo of her mother only in the visual prompt. 2) Cuts 11-15 stack multiple silent cuts very close together; consider giving Cut 12 a tiny gasping reaction from Aditi or a chilling phone notification chime line before the final warning, so the momentum doesn't stall right before the ending punch. LENGTH: about 61s; it must be 40",
+ "lines": [
+  "Us ajnabi ladki ne Aditi ka ID card pehan liya!",
+  "Par ye khaufnak raat shuru hui das minute pehle.",
+  "Koramangala ke is puraane PG mein, baarish ke beech har floor sannaate mein dooba tha.",
+  "Late night shift se thaki Aditi bas kamre mein jaakar sona chahti thi.",
+  "Par biometric machine laal jal rahi thi... khali room ka signal dekar.",
+  "Lekin darwaza khula tha... aur andar Sneha ki t-shirt pehne koi soya tha.",
+  "Sneha? Tu kab lauti?",
+  "Karwat badalte hi Aditi kaanp uthi... wo chehra Sneha ka nahi tha!",
+  "Ab ye kamra mera hai.",
+  "Khatak! Darwaza andar se kaskar band ho gaya!",
+  "Tabhi phone baja... hostel app ne Aditi ko 'Checked Out' mark kar diya tha.",
+  "Aaj raat hostel ka biometric zaroor dekhna... kahin koi tumhari pehchan toh nahi chura raha?"
+ ]
+}
