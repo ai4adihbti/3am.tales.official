@@ -1,0 +1,20 @@
+{
+ "hook": "Raat dhai baje Purulia ke jungle mein koi toll tax nahi maangta.",
+ "hook_text": "Purulia forest ka 2 30 AM QR Code",
+ "critic": 75,
+ "feedback": "Solid concept and execution—modern Indian tech-urban legend (UPI/QR code toll trap) blended with atmospheric Purulia folklore. Pacing is slightly stretched at ~78s against the 40-52s target reel length. To tighten: 1) Cut 4 mentions Souvik gave his jacket to Rohan, but in Image I4/I5 descriptions Souvik is still wearing his olive jacket; fix prompt continuity so Rohan is visibly wearing Souvik's oversized bomber jacket (which also strengthens the emotional payoff when the guard takes Souvik's place). 2) In Cut 10, sharpen the notification line to punchier spoken phrasing: '<gasp> Screen par to",
+ "lines": [
+  "Raat dhai baje Purulia ke jungle mein koi toll tax nahi maangta.",
+  "Lekin Souvik ne phone screen dekhi, toh khoon jam gaya.",
+  "Subah Rohan ki behen ki shaadi thi, isliye dono dost aadhi raat ko hi scooty se nikal pade.",
+  "Souvik ne muskuraakar apna jacket Rohan ko diya tha, taaki use thand na lage.",
+  "Bhai, gaadi tez chala... Purulia ke is raaste par koi nahi rukta!",
+  "Tabhi ghane kohre mein ek jang laga lohe ka barrier nazar aaya.",
+  "Raincoat ke hood mein chhipe us guard ne bina kuch bole QR code aage kar diya.",
+  "Jaldi nikalne ki hadbadi mein Souvik ne bina dekhe turant scan kar diya.",
+  "Notification aaya, paise kisi toll ko nahi... khud Souvik ke hi khaate mein transfer hue the.",
+  "Scooty start hui, aur wo puraana ajnabi Rohan ko lekar hawa ki tarah gaayab ho gaya.",
+  "Puraana pehredaar aazaad ho chuka tha, aur Souvik ke jism par wahi bheega hood aa chuka tha.",
+  "Raat mein veeraan mod par koi QR code dikhe, toh kabhi scan mat karna... agli baari tumhari hogi."
+ ]
+}

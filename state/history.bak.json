@@ -3743,7 +3743,7 @@
         "avg_watch_s": 6.1
       },
       "score": 10.21,
-      "metrics_at": "2026-12-13T10:54:28+00:00"
+      "metrics_at": "2026-12-14T10:54:36+00:00"
     },
     {
       "title": "Bikaner Ka 2 AM Sangeet — Part 1",
@@ -3862,7 +3862,7 @@
         "avg_watch_s": 11.1
       },
       "score": 27.62,
-      "metrics_at": "2026-12-13T10:54:28+00:00"
+      "metrics_at": "2026-12-14T10:54:36+00:00"
     },
     {
       "title": "Mukteshwar Ki Amavas Rasoi — Part 1",
@@ -3978,7 +3978,7 @@
         "avg_watch_s": 5.7
       },
       "score": 11.08,
-      "metrics_at": "2026-12-13T10:54:28+00:00"
+      "metrics_at": "2026-12-14T10:54:36+00:00"
     },
     {
       "title": "Agrasen Ki Baoli Ka 3 AM Reflection — Part 1",
@@ -4094,7 +4094,7 @@
         "avg_watch_s": 3.7
       },
       "score": 6.29,
-      "metrics_at": "2026-12-13T10:54:28+00:00"
+      "metrics_at": "2026-12-14T10:54:36+00:00"
     },
     {
       "title": "Hitec City Ka 3 AM Shared Cab — Part 1",
@@ -4213,7 +4213,7 @@
         "avg_watch_s": 14.9
       },
       "score": 46.55,
-      "metrics_at": "2026-12-13T10:54:28+00:00"
+      "metrics_at": "2026-12-14T10:54:36+00:00"
     },
     {
       "title": "Salt Lake Sector V Ka 3:15 AM Pantry — Part 1",
@@ -4333,7 +4333,7 @@
         "avg_watch_s": 5.1
       },
       "score": 8.27,
-      "metrics_at": "2026-12-13T10:54:28+00:00"
+      "metrics_at": "2026-12-14T10:54:36+00:00"
     },
     {
       "title": "Alappuzha Backwaters Ka 2:15 AM Shikara — Part 1",
@@ -4449,7 +4449,7 @@
         "avg_watch_s": 6.1
       },
       "score": 64.42,
-      "metrics_at": "2026-12-13T10:54:28+00:00"
+      "metrics_at": "2026-12-14T10:54:36+00:00"
     },
     {
       "title": "Shaniwar Wada Ka 12:01 AM Time Slip — Part 1",
@@ -4565,7 +4565,7 @@
         "avg_watch_s": 8.1
       },
       "score": 21.51,
-      "metrics_at": "2026-12-13T10:54:28+00:00"
+      "metrics_at": "2026-12-14T10:54:36+00:00"
     },
     {
       "title": "Mithila Ka Band Darwaza — Part 1",
@@ -4687,7 +4687,7 @@
         "avg_watch_s": 8.3
       },
       "score": 31.23,
-      "metrics_at": "2026-12-13T10:54:28+00:00"
+      "metrics_at": "2026-12-14T10:54:36+00:00"
     },
     {
       "title": "Kundalpur Ka 2 AM Chulha — Part 1",
@@ -4809,7 +4809,7 @@
         "avg_watch_s": 6.0
       },
       "score": 9.08,
-      "metrics_at": "2026-12-13T10:54:28+00:00"
+      "metrics_at": "2026-12-14T10:54:36+00:00"
     },
     {
       "title": "Jalandhar Depot Ka 3:15 AM Parcel — Part 1",
@@ -4928,7 +4928,7 @@
         "avg_watch_s": 7.3
       },
       "score": 105.48,
-      "metrics_at": "2026-12-13T10:54:28+00:00"
+      "metrics_at": "2026-12-14T10:54:36+00:00"
     },
     {
       "title": "Daryaganj PG Ki 2:30 AM Lift — Part 1",
@@ -5048,7 +5048,7 @@
         "avg_watch_s": 7.5
       },
       "score": 14.4,
-      "metrics_at": "2026-12-13T10:54:28+00:00"
+      "metrics_at": "2026-12-14T10:54:36+00:00"
     },
     {
       "title": "Bundelkhand Ki 2 AM Chhatri — Part 1",
@@ -5156,7 +5156,19 @@
       "permalink": "https://www.instagram.com/reel/Dg4VyeLhlZt/",
       "posted_at": "2026-12-13T07:47:08+00:00",
       "youtube_id": "Gj6yi-q_F_Y",
-      "youtube_url": "https://youtube.com/shorts/Gj6yi-q_F_Y"
+      "youtube_url": "https://youtube.com/shorts/Gj6yi-q_F_Y",
+      "metrics": {
+        "views": 122,
+        "reach": 116,
+        "likes": 0,
+        "comments": 0,
+        "shares": 0,
+        "saved": 0,
+        "total_interactions": 0,
+        "avg_watch_s": 5.5
+      },
+      "score": 9.41,
+      "metrics_at": "2026-12-14T10:54:36+00:00"
     },
     {
       "title": "Mattancherry Ka 2:40 AM Godown — Part 1",
@@ -5253,18 +5265,65 @@
       "posted_at": "2026-12-14T07:47:09+00:00",
       "youtube_id": "fcUsiRfQ-4I",
       "youtube_url": "https://youtube.com/shorts/fcUsiRfQ-4I"
+    },
+    {
+      "title": "Purulia Forest Checkpost Ka 2:30 AM QR Code — Part 1",
+      "series_title": "Purulia Forest Checkpost Ka 2:30 AM QR Code",
+      "series_id": "20261214-purulia-forest-checkpost-ka-2-30-am-qr-c",
+      "part": 1,
+      "total_parts": 1,
+      "format": "friends_dare",
+      "hook": "Raat dhai baje Purulia ke jungle mein koi toll tax nahi maangta.",
+      "critic_score": 75,
+      "voice_engine": "gemini",
+      "images": [
+        "cloudflare"
+      ],
+      "duration_s": 72.419,
+      "file": "reel-20261214-105435.mp4",
+      "caption": "Purulia forest raat 2:30 baje? | Bhoot ki kahani | Hindi horror story\n\nTum hote toh aisi sunsaan jagah pe QR scan karke toll dete kya? 👀\n\nYe reel us dost ko bhejo jo raat ko akele road trip pe nikal jaata hai\nRoz 1 PM aur 9 PM nayi darawni kahani 🕯️ Follow karo\n\n(kalpanik kahani)\n.\n.\n#darawnikahani #hindistory #horrorstories #bhootiyakahani #hindihorrorstory #puruliaforest",
+      "qa": {
+        "ok": true,
+        "errors": [],
+        "warnings": [],
+        "duration_s": 72.5,
+        "loudness_lufs": -14.1,
+        "voice_engine": "gemini",
+        "image_providers": [
+          "cloudflare"
+        ],
+        "redrawn": [
+          "I8",
+          "I7",
+          "I8",
+          "I9"
+        ],
+        "gemini_images": 0,
+        "gpu_motion_clips": 0,
+        "modal_usd": 0.0,
+        "cloudflare_neurons": 4156,
+        "hq_images": 0,
+        "est_cost_usd": 0.136,
+        "month_spend_usd": 3.93
+      },
+      "style": "illustrated",
+      "media_id": "17876142483645068",
+      "permalink": "https://www.instagram.com/reel/Dg7xg9pOEzz/",
+      "posted_at": "2026-12-14T15:47:08+00:00",
+      "youtube_id": "wuPRrVytQBk",
+      "youtube_url": "https://youtube.com/shorts/wuPRrVytQBk"
     }
   ],
   "used_video_ids": [],
-  "learnings": "Best performers:\n- [family_bond] \"Tezpur Hospital Ka 2:45 AM Call — Part 1\" · hook: \"Bhaiya!\" · views 138, shares 3, saves 0, comments 0, watched on average 6.9s of 59s (12%)\n- [shehar] \"Koramangala PG Ka 404 Room — Part 1\" · hook: \"Us ajnabi ladki ne Aditi ka ID card pehan liya!\" · views 129, shares 2, saves 0, comments 0, watched on average 7.3s of 59s (12%)\n- [family_bond] \"Devgad Ghat Ki Aakhri Auto — Part 1\" · hook: \"Devgad Ghat par raat do baje, saaya peeche pada tha...\" · views 150, shares 1, saves 1, comments 0, watched on average 8.1s of 64s (13%)\nWeakest performers:\n- [safar] \"Satpura Ghat Ki 3 AM Bus — Part 1\" · hook: \"Is bus mein solah log nahi... sirf tum zinda ho!\" · views 196, shares 0, saves 0, comments 0, watched on average 3.3s of 60s (5%)\n- [family_bond] \"Solan By-Pass Ka 2 AM Dhaba — Part 1\" · hook: \"Barog tunnel ke paas car kabhi nahi pahunchi...\" · views 112, shares 0, saves 0, comments 0, watched on average 3.0s of 56s (5%)\n- [friends_dare] \"Shillong Hospital Ka 3 AM Live Stream — Part 1\" · hook: \"Screen par teen chehre the... par camera box char dikha raha tha.\" · views 119, shares 0, saves 0, comments 0, watched on average 2.0s of 60s (3%)\nStory-type average SCORES (a points score, not seconds; higher is better): {\"family_bond\": {\"n\": 13, \"avg\": 49.16}, \"lok_katha\": {\"n\": 13, \"avg\": 38.79}, \"village_secret\": {\"n\": 11, \"avg\": 25.02}, \"purani_haveli\": {\"n\": 4, \"avg\": 13.9}, \"friends_dare\": {\"n\": 9, \"avg\": 29.96}, \"shehar\": {\"n\": 11, \"avg\": 44.28}, \"safar\": {\"n\": 9, \"avg\": 18.85}, \"asli_jagah\": {\"n\": 9, \"avg\": 21.66}, \"rahasya\": {\"n\": 7, \"avg\": 19.47}}\nLessons:\n- Prioritize 'family_bond' and 'shehar' story types, as they yield the highest engagement scores (avg 49.16 and 44.28), while strictly avoiding 'purani_haveli' and 'safar' which perform poorly.\n- Use direct, conversational hooks like addressing someone directly ('Bhaiya!') or introducing immediate personal peril to retain viewer attention past the 7-second mark, rather than complex or atmospheric setups.\n- Avoid overly complex or slow-burn hooks (like 'Is bus mein solah log nahi...'), which cause watch time to plummet to 3% to 5% and result in zero shares.\n- Ensure content drives shares by grounding horror in familiar, relatable urban or familial locations (like hospitals and PGs) rather than abstract or distant settings.",
+  "learnings": "Best performers:\n- [family_bond] \"Tezpur Hospital Ka 2:45 AM Call — Part 1\" · hook: \"Bhaiya!\" · views 138, shares 3, saves 0, comments 0, watched on average 6.9s of 59s (12%)\n- [shehar] \"Koramangala PG Ka 404 Room — Part 1\" · hook: \"Us ajnabi ladki ne Aditi ka ID card pehan liya!\" · views 129, shares 2, saves 0, comments 0, watched on average 7.3s of 59s (12%)\n- [family_bond] \"Devgad Ghat Ki Aakhri Auto — Part 1\" · hook: \"Devgad Ghat par raat do baje, saaya peeche pada tha...\" · views 150, shares 1, saves 1, comments 0, watched on average 8.1s of 64s (13%)\nWeakest performers:\n- [safar] \"Satpura Ghat Ki 3 AM Bus — Part 1\" · hook: \"Is bus mein solah log nahi... sirf tum zinda ho!\" · views 196, shares 0, saves 0, comments 0, watched on average 3.3s of 60s (5%)\n- [family_bond] \"Solan By-Pass Ka 2 AM Dhaba — Part 1\" · hook: \"Barog tunnel ke paas car kabhi nahi pahunchi...\" · views 112, shares 0, saves 0, comments 0, watched on average 3.0s of 56s (5%)\n- [friends_dare] \"Shillong Hospital Ka 3 AM Live Stream — Part 1\" · hook: \"Screen par teen chehre the... par camera box char dikha raha tha.\" · views 119, shares 0, saves 0, comments 0, watched on average 2.0s of 60s (3%)\nStory-type average SCORES (a points score, not seconds; higher is better): {\"family_bond\": {\"n\": 13, \"avg\": 49.16}, \"lok_katha\": {\"n\": 14, \"avg\": 36.7}, \"village_secret\": {\"n\": 11, \"avg\": 25.02}, \"purani_haveli\": {\"n\": 4, \"avg\": 13.9}, \"friends_dare\": {\"n\": 9, \"avg\": 29.96}, \"shehar\": {\"n\": 11, \"avg\": 44.28}, \"safar\": {\"n\": 9, \"avg\": 18.85}, \"asli_jagah\": {\"n\": 9, \"avg\": 21.66}, \"rahasya\": {\"n\": 7, \"avg\": 19.47}}\nLessons:\n- Prioritize high-performing story types like 'family_bond' (avg score 49.16) and 'shehar' (avg score 44.28), while completely avoiding weaker formats like 'purani_haveli' (avg score 13.9) and 'safar'.\n- Craft relatable, high-stakes narrative hooks involving familiar settings or personal peril rather than overly complex setups, as seen in the top-performing 'Devgad Ghat' hook that drove better watch times.\n- Avoid starting with slow or confusing exposition that causes immediate drop-offs; weakest performers suffered from abysmal watch times (3% to 5%) due to ineffective hooks.\n- Drive social shares by incorporating localized, urban legends or realistic urban horror ('shehar') that viewers can easily relate to and share within their peer groups.",
   "format_scores": {
     "family_bond": {
       "n": 13,
       "avg": 49.16
     },
     "lok_katha": {
-      "n": 13,
-      "avg": 38.79
+      "n": 14,
+      "avg": 36.7
     },
     "village_secret": {
       "n": 11,
@@ -5383,26 +5442,16 @@
     "Bundelkhand Ki 2 AM Chhatri",
     "Chhapra Ki 2 AM Payal",
     "Mattancherry Ka 2:40 AM Godown",
-    "Osian Dunes Ka 2:15 AM Camp"
+    "Osian Dunes Ka 2:15 AM Camp",
+    "Purulia Forest Checkpost Ka 2:30 AM QR Code"
   ],
   "spend": {
     "month": "2026-12",
-    "usd": 3.7972
+    "usd": 3.9328
   },
   "last_voice_style": "narrator",
   "last_narrator_gender": "female",
   "story_log": [
-    {
-      "title": "Shillong Hospital Ka 3 AM Live Stream",
-      "format": "friends_dare",
-      "parts": 1,
-      "twist": "Simran gets a call from Rohan's mother crying that Rohan died in a bike crash two hours ago on his way to meet them—the 'Rohan' walking with them has no face bo",
-      "region": "Meghalaya (Shillong)",
-      "setting": "A mist-heavy, abandoned British-era tuberculosis hospital deep in the hills at 3:00 AM.",
-      "entity": "Parchhai Ka Mehman / Soul-Swapping Sanatorium Pret",
-      "protagonist": "Aarav, 21, college student with two best friends",
-      "emotion": "Shock, guilt, and sudden terrifying horror"
-    },
     {
       "title": "Osian Stepwell Ka 3 AM Flashlight",
       "format": "friends_dare",
@@ -5831,6 +5880,17 @@
       "entity": "Ret Ka Saaya (Desert Mimic) / Voice Stealer",
       "protagonist": "Kabir, 22, male, engineering student on a desert road trip with his three college buddies",
       "emotion": "Playful bravado spiraling into claustrophobic panic and shattering betrayal"
+    },
+    {
+      "title": "Purulia Forest Checkpost Ka 2:30 AM QR Code",
+      "format": "friends_dare",
+      "parts": 1,
+      "twist": "The notification shows Souvik just paid himself the entry fee, realizing the previous hooded toll-guard was an earlier trapped victim who just rode away on Souv",
+      "region": "West Bengal (Purulia / Ayodhya Hills forest fringe)",
+      "setting": "A rusted, deserted forest department barrier checkpost engulfed in dense sal tree mist at 2:30 AM.",
+      "entity": "Nishi Daak / Phantom Forest Toll Trap",
+      "protagonist": "Souvik, 22, male, freelance photographer driving his scooty with his two college friends",
+      "emotion": "Impulsive arrogance disintegrating into spine-chilling betrayal and panic"
     }
   ],
   "followers": 1,
@@ -5848,11 +5908,11 @@
   },
   "cf_day": {
     "date": "2026-12-14",
-    "used": 4363
+    "used": 8519
   },
   "style_scores": {
     "illustrated": {
-      "n": 67,
+      "n": 68,
       "avg_watch_s": 7.2,
       "avg_reach": 120
     },
