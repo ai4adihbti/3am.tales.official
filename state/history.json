@@ -4508,7 +4508,7 @@
         "avg_watch_s": 4.5
       },
       "score": 18.33,
-      "metrics_at": "2026-12-20T03:54:28+00:00"
+      "metrics_at": "2026-12-21T03:54:27+00:00"
     },
     {
       "title": "Kuldhara Ka 12 AM Raaz — Part 1",
@@ -4625,7 +4625,7 @@
         "avg_watch_s": 4.1
       },
       "score": 7.82,
-      "metrics_at": "2026-12-20T03:54:28+00:00"
+      "metrics_at": "2026-12-21T03:54:27+00:00"
     },
     {
       "title": "Kangra Ka 1:15 AM Pital Sandook — Part 1",
@@ -4747,7 +4747,7 @@
         "avg_watch_s": 11.4
       },
       "score": 24.95,
-      "metrics_at": "2026-12-20T03:54:28+00:00"
+      "metrics_at": "2026-12-21T03:54:27+00:00"
     },
     {
       "title": "Siliguri Junction Ka 3:02 AM Waiting Room — Part 1",
@@ -4868,7 +4868,7 @@
         "avg_watch_s": 9.2
       },
       "score": 15.65,
-      "metrics_at": "2026-12-20T03:54:28+00:00"
+      "metrics_at": "2026-12-21T03:54:27+00:00"
     },
     {
       "title": "Koramangala PG Ka 404 Room — Part 1",
@@ -4988,7 +4988,7 @@
         "avg_watch_s": 7.1
       },
       "score": 57.63,
-      "metrics_at": "2026-12-20T03:54:28+00:00"
+      "metrics_at": "2026-12-21T03:54:27+00:00"
     },
     {
       "title": "Andheri West Ka 2:15 AM Flatmate — Part 1",
@@ -5109,7 +5109,7 @@
         "avg_watch_s": 4.1
       },
       "score": 5.97,
-      "metrics_at": "2026-12-20T03:54:28+00:00"
+      "metrics_at": "2026-12-21T03:54:27+00:00"
     },
     {
       "title": "Chhapra Ki 2 AM Payal — Part 1",
@@ -5228,7 +5228,7 @@
         "avg_watch_s": 8.6
       },
       "score": 13.22,
-      "metrics_at": "2026-12-20T03:54:28+00:00"
+      "metrics_at": "2026-12-21T03:54:27+00:00"
     },
     {
       "title": "Osian Dunes Ka 2:15 AM Camp — Part 1",
@@ -5347,7 +5347,7 @@
         "avg_watch_s": 9.9
       },
       "score": 13.71,
-      "metrics_at": "2026-12-20T03:54:28+00:00"
+      "metrics_at": "2026-12-21T03:54:27+00:00"
     },
     {
       "title": "Varanasi Ghat Ki 2:15 AM Naav — Part 1",
@@ -5467,7 +5467,7 @@
         "avg_watch_s": 9.6
       },
       "score": 22.29,
-      "metrics_at": "2026-12-20T03:54:28+00:00"
+      "metrics_at": "2026-12-21T03:54:27+00:00"
     },
     {
       "title": "Kasauli Express Ka Berth 32 — Part 1",
@@ -5573,17 +5573,17 @@
       "youtube_id": "uFNpkTD8YTQ",
       "youtube_url": "https://youtube.com/shorts/uFNpkTD8YTQ",
       "metrics": {
-        "views": 132,
-        "reach": 120,
+        "views": 133,
+        "reach": 121,
         "likes": 5,
         "comments": 0,
         "shares": 1,
         "saved": 0,
         "total_interactions": 6,
-        "avg_watch_s": 8.6
+        "avg_watch_s": 8.5
       },
-      "score": 90.41,
-      "metrics_at": "2026-12-20T03:54:28+00:00"
+      "score": 89.67,
+      "metrics_at": "2026-12-21T03:54:27+00:00"
     },
     {
       "title": "Buldhana Kuan Ki 2:30 AM Ghunghat — Part 1",
@@ -5702,7 +5702,7 @@
         "avg_watch_s": 6.9
       },
       "score": 11.07,
-      "metrics_at": "2026-12-20T03:54:28+00:00"
+      "metrics_at": "2026-12-21T03:54:27+00:00"
     },
     {
       "title": "Agrasen ki Baoli Ka 1:15 AM Echo — Part 1",
@@ -5815,7 +5815,7 @@
         "avg_watch_s": 5.6
       },
       "score": 17.44,
-      "metrics_at": "2026-12-20T03:54:28+00:00"
+      "metrics_at": "2026-12-21T03:54:27+00:00"
     },
     {
       "title": "Lambi Dehar Mines Ka 2:15 AM Weighbridge — Part 1",
@@ -5917,7 +5917,19 @@
       "style": "illustrated",
       "media_id": "18097634762193551",
       "permalink": "https://www.instagram.com/reel/DhIpfetvV5B/",
-      "posted_at": "2026-12-19T15:47:10+00:00"
+      "posted_at": "2026-12-19T15:47:10+00:00",
+      "metrics": {
+        "views": 164,
+        "reach": 161,
+        "likes": 1,
+        "comments": 0,
+        "shares": 0,
+        "saved": 0,
+        "total_interactions": 1,
+        "avg_watch_s": 3.4
+      },
+      "score": 12.0,
+      "metrics_at": "2026-12-21T03:54:27+00:00"
     },
     {
       "title": "Hitec City Ki 2:15 AM Lift — Part 1",
@@ -6008,10 +6020,54 @@
       "media_id": "18161220388524679",
       "permalink": "https://www.instagram.com/reel/DhLOTpFNjwN/",
       "posted_at": "2026-12-20T15:47:09+00:00"
+    },
+    {
+      "title": "Kuldhara Village Ka 2:15 AM Register — Part 1",
+      "series_title": "Kuldhara Village Ka 2:15 AM Register",
+      "series_id": "20261221-kuldhara-village-ka-2-15-am-register",
+      "part": 1,
+      "total_parts": 1,
+      "format": "asli_jagah",
+      "hook": "Kuldhara ke ghar raat ko mat ginna!",
+      "critic_score": 84,
+      "voice_engine": "gemini",
+      "images": [
+        "cloudflare"
+      ],
+      "duration_s": 56.734,
+      "file": "reel-20261221-035427.mp4",
+      "caption": "Kuldhara village ka sach | Bhoot ki kahani | Hindi horror story\n\nTum hote toh 2:15 AM pe live stream band karke bhaag jaate ya nahi?\n\nYe reel us dost ko bhejo jo kehta hai bhoot-voot kuch nahi hote\nRoz 1 PM aur 9 PM nayi darawni kahani 🕯️ Follow karo\n\n(kalpanik kahani)\n.\n.\n#darawnikahani #hindistory #horrorstories #bhootiyakahani #hindihorrorstory #kuldhara #bhootiya",
+      "qa": {
+        "ok": true,
+        "errors": [],
+        "warnings": [],
+        "duration_s": 56.8,
+        "loudness_lufs": -14.1,
+        "voice_engine": "gemini",
+        "image_providers": [
+          "cloudflare"
+        ],
+        "redrawn": [
+          "I1",
+          "I6",
+          "I4"
+        ],
+        "gemini_images": 0,
+        "gpu_motion_clips": 0,
+        "modal_usd": 0.0,
+        "cloudflare_neurons": 3395,
+        "hq_images": 0,
+        "est_cost_usd": 0.112,
+        "month_spend_usd": 5.43
+      },
+      "style": "illustrated",
+      "media_id": "18132721612876463",
+      "permalink": "https://www.instagram.com/reel/DhM8JZEvyzg/",
+      "posted_at": "2026-12-21T07:47:09+00:00"
     }
   ],
   "used_video_ids": [],
-  "learnings": "Best performers:\n- [family_bond] \"Tezpur Hospital Ka 2:45 AM Call — Part 1\" · hook: \"Bhaiya!\" · views 138, shares 3, saves 0, comments 0, watched on average 6.9s of 59s (12%)\n- [shehar] \"Koramangala PG Ka 404 Room — Part 1\" · hook: \"Us ajnabi ladki ne Aditi ka ID card pehan liya!\" · views 129, shares 2, saves 0, comments 0, watched on average 7.3s of 59s (12%)\n- [family_bond] \"Devgad Ghat Ki Aakhri Auto — Part 1\" · hook: \"Devgad Ghat par raat do baje, saaya peeche pada tha...\" · views 150, shares 1, saves 1, comments 0, watched on average 8.1s of 64s (13%)\nWeakest performers:\n- [safar] \"Satpura Ghat Ki 3 AM Bus — Part 1\" · hook: \"Is bus mein solah log nahi... sirf tum zinda ho!\" · views 196, shares 0, saves 0, comments 0, watched on average 3.3s of 60s (5%)\n- [family_bond] \"Solan By-Pass Ka 2 AM Dhaba — Part 1\" · hook: \"Barog tunnel ke paas car kabhi nahi pahunchi...\" · views 112, shares 0, saves 0, comments 0, watched on average 3.0s of 56s (5%)\n- [friends_dare] \"Shillong Hospital Ka 3 AM Live Stream — Part 1\" · hook: \"Screen par teen chehre the... par camera box char dikha raha tha.\" · views 119, shares 0, saves 0, comments 0, watched on average 2.0s of 60s (3%)\nStory-type average SCORES (a points score, not seconds; higher is better): {\"family_bond\": {\"n\": 16, \"avg\": 46.32}, \"lok_katha\": {\"n\": 17, \"avg\": 40.49}, \"village_secret\": {\"n\": 11, \"avg\": 25.02}, \"purani_haveli\": {\"n\": 4, \"avg\": 13.9}, \"friends_dare\": {\"n\": 12, \"avg\": 27.15}, \"shehar\": {\"n\": 11, \"avg\": 44.28}, \"safar\": {\"n\": 9, \"avg\": 18.85}, \"asli_jagah\": {\"n\": 12, \"avg\": 21.09}, \"rahasya\": {\"n\": 7, \"avg\": 19.47}}\nLessons:\n- Prioritize high-performing story types like family_bond (avg score 46.32) and shehar (avg score 44.28), while avoiding purani_haveli and safar which have much lower engagement scores.\n- Use direct, urgent, and personal dialogue hooks like 'Bhaiya!' or mystery involving familiar settings rather than overly complex conceptual hooks, as they achieve higher retention (over 7s average watch time vs under 3.5s).\n- Keep total video length or pacing tighter; current 60-second formats suffer from severe drop-offs, with audiences abandoning the video after 3 to 8 seconds.\n- Drive shares by grounding horror in relatable, localized urban or family settings (like PG rooms or hospital night shifts) rather than generic travel or bus horror themes.",
+  "learnings": "Best performers:\n- [family_bond] \"Tezpur Hospital Ka 2:45 AM Call — Part 1\" · hook: \"Bhaiya!\" · views 138, shares 3, saves 0, comments 0, watched on average 6.9s of 59s (12%)\n- [shehar] \"Koramangala PG Ka 404 Room — Part 1\" · hook: \"Us ajnabi ladki ne Aditi ka ID card pehan liya!\" · views 129, shares 2, saves 0, comments 0, watched on average 7.3s of 59s (12%)\n- [family_bond] \"Devgad Ghat Ki Aakhri Auto — Part 1\" · hook: \"Devgad Ghat par raat do baje, saaya peeche pada tha...\" · views 150, shares 1, saves 1, comments 0, watched on average 8.1s of 64s (13%)\nWeakest performers:\n- [safar] \"Satpura Ghat Ki 3 AM Bus — Part 1\" · hook: \"Is bus mein solah log nahi... sirf tum zinda ho!\" · views 196, shares 0, saves 0, comments 0, watched on average 3.3s of 60s (5%)\n- [family_bond] \"Solan By-Pass Ka 2 AM Dhaba — Part 1\" · hook: \"Barog tunnel ke paas car kabhi nahi pahunchi...\" · views 112, shares 0, saves 0, comments 0, watched on average 3.0s of 56s (5%)\n- [friends_dare] \"Shillong Hospital Ka 3 AM Live Stream — Part 1\" · hook: \"Screen par teen chehre the... par camera box char dikha raha tha.\" · views 119, shares 0, saves 0, comments 0, watched on average 2.0s of 60s (3%)\nStory-type average SCORES (a points score, not seconds; higher is better): {\"family_bond\": {\"n\": 16, \"avg\": 46.32}, \"lok_katha\": {\"n\": 17, \"avg\": 40.45}, \"village_secret\": {\"n\": 11, \"avg\": 25.02}, \"purani_haveli\": {\"n\": 4, \"avg\": 13.9}, \"friends_dare\": {\"n\": 12, \"avg\": 27.15}, \"shehar\": {\"n\": 12, \"avg\": 41.59}, \"safar\": {\"n\": 9, \"avg\": 18.85}, \"asli_jagah\": {\"n\": 12, \"avg\": 21.09}, \"rahasya\": {\"n\": 7, \"avg\": 19.47}}\nLessons:\n- Prioritize 'family_bond' and 'shehar' story types as they show significantly higher engagement scores (averaging over 41) compared to weaker formats like 'purani_haveli' and 'safar'.\n- Keep hooks direct, conversational, and urgent (e.g., using 'Bhaiya!' or personal confrontations), which successfully retain viewers for over 7 seconds on average.\n- Avoid abstract or overly complex philosophical hooks like 'Is bus mein solah log nahi... sirf tum zinda ho!', which cause severe drop-offs and low watch times under 3.5 seconds.\n- Eliminate low-performing story formats such as 'purani_haveli' and 'safar' which average under 19 points in audience response score.",
   "format_scores": {
     "family_bond": {
       "n": 16,
@@ -6019,7 +6075,7 @@
     },
     "lok_katha": {
       "n": 17,
-      "avg": 40.49
+      "avg": 40.45
     },
     "village_secret": {
       "n": 11,
@@ -6034,8 +6090,8 @@
       "avg": 27.15
     },
     "shehar": {
-      "n": 11,
-      "avg": 44.28
+      "n": 12,
+      "avg": 41.59
     },
     "safar": {
       "n": 9,
@@ -6151,26 +6207,16 @@
     "Lambi Dehar Mines Ka 2:15 AM Weighbridge",
     "Salt Lake Sector V Ki 2:30 AM Shift",
     "Hitec City Ki 2:15 AM Lift",
-    "Shivajinagar Hostel Ki 2:30 AM Entry"
+    "Shivajinagar Hostel Ki 2:30 AM Entry",
+    "Kuldhara Village Ka 2:15 AM Register"
   ],
   "spend": {
     "month": "2026-12",
-    "usd": 5.3156
+    "usd": 5.4277
   },
   "last_voice_style": "narrator",
   "last_narrator_gender": "female",
   "story_log": [
-    {
-      "title": "Guwahati Post Office Ka 3 AM Parcel",
-      "format": "rahasya",
-      "parts": 1,
-      "twist": "Rohan turns around to check who recorded the video, only to find the room empty, but when he looks back down, his hands are taped inside the parcel box—he isn't",
-      "region": "Assam (Guwahati)",
-      "setting": "A dim, rain-drenched sorting office of a night courier service in Guwahati at 3:00 AM, filled with yellow lamps and heavy rain hitting the tin roof.",
-      "entity": "Time Loop / The Recursive Package (Mind-bending psychological mystery, non-ghost)",
-      "protagonist": "Rohan, 22, night-shift sorting clerk working to pay his college fees",
-      "emotion": "Paranoia, eerie curiosity, and chilling self-realization"
-    },
     {
       "title": "Bikaner Ka 2 AM Sangeet",
       "format": "rahasya",
@@ -6599,12 +6645,23 @@
       "entity": "Biometric Doppelgänger / Register Time-Loop curse",
       "protagonist": "Riya, 21, female, exhausted engineering student sneaking back in after midnight library prep",
       "emotion": "Paralyzing exam-anxiety mixed with uncanny dread and identity shock"
+    },
+    {
+      "title": "Kuldhara Village Ka 2:15 AM Register",
+      "format": "asli_jagah",
+      "parts": 1,
+      "twist": "Kabir's phone camera flips to front view: the stream is still live, but the screen shows him standing in 1825 period attire among hundreds of silent villagers, ",
+      "region": "Rajasthan (Jaisalmer / Kuldhara ruins)",
+      "setting": "The desolate sandstone threshold of Kuldhara's abandoned central temple courtyard under a blinding desert moon at 2:15 AM.",
+      "entity": "The Paliwal curse / Phantom Census Register of 1825",
+      "protagonist": "Kabir, 22, male, cocky urban travel-influencer live-vlogging his night trespass",
+      "emotion": "Smug viral arrogance shattered by cold, inescapable entrapment"
     }
   ],
   "followers": 1,
   "format_block": {
-    "format": "shehar",
-    "target": 3
+    "format": "asli_jagah",
+    "target": 2
   },
   "ig_token": {
     "hash": "08dcf1e8582f",
@@ -6615,14 +6672,14 @@
     "usd": 0.0
   },
   "cf_day": {
-    "date": "2026-12-20",
-    "used": 7999
+    "date": "2026-12-21",
+    "used": 3395
   },
   "style_scores": {
     "illustrated": {
-      "n": 80,
+      "n": 81,
       "avg_watch_s": 7.4,
-      "avg_reach": 119
+      "avg_reach": 120
     },
     "cinematic": {
       "n": 3,
