@@ -1,0 +1,22 @@
+{
+ "hook": "Us aaine mein Ananya ka chehra nahi tha!",
+ "hook_text": "Aaine mein kaun thi?",
+ "critic": 74,
+ "feedback": "Solid reel structure with an effective cold-open jump hook and high tension throughout. To improve: 1) Dialogue Style: Use Devanagari script for common English words in the 'hi' field (e.g., 'फोन', 'स्क्रीन', 'हुडी', 'अंकल') instead of raw Roman/English text to maintain script consistency across audio generators. 2) Emotion: Cut 4 mentions her grandmother's research briefly, but we need 1-2 more seconds on Ananya's face earlier to make her emotional bond with her grandmother feel more deeply rooted before the horror takes over. LENGTH: about 70s; it must be 40-52s (roughly 80-104 spoken words)",
+ "lines": [
+  "Us aaine mein Ananya ka chehra nahi tha!",
+  "Par ye sab shuru hua raat do bajkar bees minute par...",
+  "Murshidabad ki sau saal purani haveli mein Ananya akeli files jama kar rahi thi.",
+  "Apni dadi ki khoi hui research poori karne ka ye uska aakhiri mauka tha.",
+  "Tabhi dhool bhari almari ke peeche ek peetal ki tijori mili.",
+  "Andar chamak raha tha unnees sau chaubees ka ek akela laal manik jhumka!",
+  "Jaise kisi anjaane khinchav mein aakar, Ananya ne wo jhumka apne kaan mein pehan liya.",
+  "Aur usi pal, bhaari darwaza apne aap lock ho gaya!",
+  "Phone screen par uske theek peeche sau saal purani dulhan khadi thi!",
+  "Ye nikal kyon nahi raha... uncle door kholo!",
+  "Madam, unnees sau chaubees ki file band ho chuki hai...",
+  "Ananya ka hoodie ab laal Benarasi jode mein badal chuka tha!",
+  "Usiki cheekh hamesha ke liye us purane aaine ke paar qaid ho gayi.",
+  "Purane mahalon mein mili koi bhi cheez kabhi mat pehanna... wo sirf naya shareer khojte hain."
+ ]
+}
