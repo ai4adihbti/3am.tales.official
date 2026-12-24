@@ -1,0 +1,19 @@
+{
+ "hook": "Ubalte doodh mein Sameer ne apna raakh jaisa chehra dekha!",
+ "hook_text": "Ubalte doodh mein apna jala chehra dekha…",
+ "critic": 77,
+ "feedback": "Solid twist and great horror pacing. A few tweaks to refine: Ensure character dialogue integrates seamless Romanized English words if Sameer is speaking (e.g., 'Dadi, lighting ke bina...'), though his current whisper works well emotionally. The cut sequence successfully uses silent frames to let tension breathe. LENGTH: about 66s; it must be 40-52s (roughly 80-104 spoken words).",
+ "lines": [
+  "Ubalte doodh mein Sameer ne apna raakh jaisa chehra dekha!",
+  "Par yeh sab bas das minute pehle shuru hua tha.",
+  "Mandi ke pushtaini ghar mein raat ke dedh baje kadaake ki baarish ho rahi thi.",
+  "Sameer dadi se milne aaya tha, tabhi rasoi mein bartan khadakne lage.",
+  "Andar Dadi baithi theen, bilkul thande choolhe par kadchhi chalaati hueen.",
+  "Dadi, bina aag ke itni raat ko kiske liye kheer bana rahi ho?",
+  "Us bete ke liye... jo chaalees saal pehle isi choolhe mein jal gaya tha.",
+  "Tu har saal naya shareer odhkar waapas kyu aa jaata hai beta?",
+  "Sameer ke dimaag mein chaalees saal puraani jalti aag kaundh gayi!",
+  "Doodh ki satah par uska apna chehra kisi jali hui laash jaisa tha.",
+  "Raat dedh baje agar bujha choolha khoulne lage, toh usmein apni parchhain kabhi mat dekhna."
+ ]
+}
