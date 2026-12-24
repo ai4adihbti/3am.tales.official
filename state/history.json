@@ -4928,7 +4928,7 @@
         "avg_watch_s": 7.3
       },
       "score": 105.48,
-      "metrics_at": "2026-12-23T10:54:45+00:00"
+      "metrics_at": "2026-12-24T11:00:19+00:00"
     },
     {
       "title": "Daryaganj PG Ki 2:30 AM Lift — Part 1",
@@ -5048,7 +5048,7 @@
         "avg_watch_s": 7.5
       },
       "score": 14.4,
-      "metrics_at": "2026-12-23T10:54:45+00:00"
+      "metrics_at": "2026-12-24T11:00:19+00:00"
     },
     {
       "title": "Bundelkhand Ki 2 AM Chhatri — Part 1",
@@ -5168,7 +5168,7 @@
         "avg_watch_s": 5.5
       },
       "score": 9.41,
-      "metrics_at": "2026-12-23T10:54:45+00:00"
+      "metrics_at": "2026-12-24T11:00:19+00:00"
     },
     {
       "title": "Mattancherry Ka 2:40 AM Godown — Part 1",
@@ -5288,7 +5288,7 @@
         "avg_watch_s": 8.6
       },
       "score": 29.29,
-      "metrics_at": "2026-12-23T10:54:45+00:00"
+      "metrics_at": "2026-12-24T11:00:19+00:00"
     },
     {
       "title": "Purulia Forest Checkpost Ka 2:30 AM QR Code — Part 1",
@@ -5408,7 +5408,7 @@
         "avg_watch_s": 16.1
       },
       "score": 31.99,
-      "metrics_at": "2026-12-23T10:54:45+00:00"
+      "metrics_at": "2026-12-24T11:00:19+00:00"
     },
     {
       "title": "Mansa Toll Plaza Ki 2:40 AM Chhabeel — Part 1",
@@ -5526,7 +5526,7 @@
         "avg_watch_s": 11.8
       },
       "score": 39.89,
-      "metrics_at": "2026-12-23T10:54:45+00:00"
+      "metrics_at": "2026-12-24T11:00:19+00:00"
     },
     {
       "title": "Kumaon Gaon Ka 2:15 AM Diyara — Part 1",
@@ -5642,7 +5642,7 @@
         "avg_watch_s": 9.8
       },
       "score": 72.78,
-      "metrics_at": "2026-12-23T10:54:45+00:00"
+      "metrics_at": "2026-12-24T11:00:19+00:00"
     },
     {
       "title": "Mandar Gaon Ka 2:40 AM Chhath Ghat — Part 1",
@@ -5761,7 +5761,7 @@
         "avg_watch_s": 4.2
       },
       "score": 15.82,
-      "metrics_at": "2026-12-23T10:54:45+00:00"
+      "metrics_at": "2026-12-24T11:00:19+00:00"
     },
     {
       "title": "Mukesh Mills Ka 1:45 AM Monitor — Part 1",
@@ -5873,7 +5873,7 @@
         "avg_watch_s": 5.2
       },
       "score": 24.87,
-      "metrics_at": "2026-12-23T10:54:45+00:00"
+      "metrics_at": "2026-12-24T11:00:19+00:00"
     },
     {
       "title": "Salt Lake Sector V Ki 2:30 AM Shift — Part 1",
@@ -5985,7 +5985,7 @@
         "avg_watch_s": 7.6
       },
       "score": 11.49,
-      "metrics_at": "2026-12-23T10:54:45+00:00"
+      "metrics_at": "2026-12-24T11:00:19+00:00"
     },
     {
       "title": "Shivajinagar Hostel Ki 2:30 AM Entry — Part 1",
@@ -6099,7 +6099,7 @@
         "avg_watch_s": 8.1
       },
       "score": 22.04,
-      "metrics_at": "2026-12-23T10:54:45+00:00"
+      "metrics_at": "2026-12-24T11:00:19+00:00"
     },
     {
       "title": "Bhangarh Fort Ka 6:05 PM Lock — Part 1",
@@ -6210,7 +6210,7 @@
         "avg_watch_s": 4.0
       },
       "score": 6.84,
-      "metrics_at": "2026-12-23T10:54:45+00:00"
+      "metrics_at": "2026-12-24T11:00:19+00:00"
     },
     {
       "title": "Murshidabad Kothi Ka 2:20 AM Jhumka — Part 1",
@@ -6313,7 +6313,19 @@
       "style": "illustrated",
       "media_id": "18004316538110056",
       "permalink": "https://www.instagram.com/reel/DhSFvc_B54A/",
-      "posted_at": "2026-12-23T07:47:09+00:00"
+      "posted_at": "2026-12-23T07:47:09+00:00",
+      "metrics": {
+        "views": 112,
+        "reach": 104,
+        "likes": 0,
+        "comments": 0,
+        "shares": 0,
+        "saved": 0,
+        "total_interactions": 0,
+        "avg_watch_s": 11.0
+      },
+      "score": 17.22,
+      "metrics_at": "2026-12-24T11:00:19+00:00"
     },
     {
       "title": "Bishnupur Ka 2:00 AM Pataakha Box — Part 1",
@@ -6404,18 +6416,63 @@
       "media_id": "17973319605249492",
       "permalink": "https://www.instagram.com/reel/DhUqj6OR94J/",
       "posted_at": "2026-12-24T07:47:09+00:00"
+    },
+    {
+      "title": "Katihar Gaon Ka 1:15 AM Sandook — Part 1",
+      "series_title": "Katihar Gaon Ka 1:15 AM Sandook",
+      "series_id": "20261224-katihar-gaon-ka-1-15-am-sandook",
+      "part": 1,
+      "total_parts": 1,
+      "format": "village_secret",
+      "hook": "Sandook khulte hi mitti ka putla baahar aaya...",
+      "critic_score": 89,
+      "voice_engine": "gemini",
+      "images": [
+        "cloudflare"
+      ],
+      "duration_s": 59.241,
+      "file": "reel-20261224-110018.mp4",
+      "caption": "Katihar gaon ka rahasyamayi sandook | Bhoot ki kahani | Hindi horror story\n\nTumhe aisi raat mein dada ji ki baat maankar sandook kholna chahiye tha kya?\n\nYe reel us dost ko bhejo jo gaon ki purani haveliyon mein akela ghumta hai\nRoz 1 PM aur 9 PM nayi darawni kahani 🕯️ Follow karo\n\n(kalpanik kahani)\n.\n.\n#darawnikahani #hindistory #horrorstories #bhootiyakahani #hindihorrorstory #katihargaon #amavasya",
+      "qa": {
+        "ok": true,
+        "errors": [],
+        "warnings": [],
+        "duration_s": 59.3,
+        "loudness_lufs": -14.5,
+        "voice_engine": "gemini",
+        "image_providers": [
+          "cloudflare"
+        ],
+        "redrawn": [
+          "I1",
+          "I8",
+          "I3",
+          "I6"
+        ],
+        "gemini_images": 0,
+        "gpu_motion_clips": 0,
+        "modal_usd": 0.0,
+        "cloudflare_neurons": 4079,
+        "hq_images": 0,
+        "est_cost_usd": 0.113,
+        "month_spend_usd": 6.34
+      },
+      "style": "illustrated",
+      "media_id": "17996254392109014",
+      "permalink": "https://www.instagram.com/reel/DhVheGMCQE_/",
+      "posted_at": "2026-12-24T15:47:10+00:00"
     }
   ],
   "used_video_ids": [],
-  "learnings": "Best performers:\n- [family_bond] \"Tezpur Hospital Ka 2:45 AM Call — Part 1\" · hook: \"Bhaiya!\" · views 138, shares 3, saves 0, comments 0, watched on average 6.9s of 59s (12%)\n- [shehar] \"Koramangala PG Ka 404 Room — Part 1\" · hook: \"Us ajnabi ladki ne Aditi ka ID card pehan liya!\" · views 129, shares 2, saves 0, comments 0, watched on average 7.3s of 59s (12%)\n- [family_bond] \"Devgad Ghat Ki Aakhri Auto — Part 1\" · hook: \"Devgad Ghat par raat do baje, saaya peeche pada tha...\" · views 150, shares 1, saves 1, comments 0, watched on average 8.1s of 64s (13%)\nWeakest performers:\n- [safar] \"Satpura Ghat Ki 3 AM Bus — Part 1\" · hook: \"Is bus mein solah log nahi... sirf tum zinda ho!\" · views 196, shares 0, saves 0, comments 0, watched on average 3.3s of 60s (5%)\n- [family_bond] \"Solan By-Pass Ka 2 AM Dhaba — Part 1\" · hook: \"Barog tunnel ke paas car kabhi nahi pahunchi...\" · views 112, shares 0, saves 0, comments 0, watched on average 3.0s of 56s (5%)\n- [friends_dare] \"Shillong Hospital Ka 3 AM Live Stream — Part 1\" · hook: \"Screen par teen chehre the... par camera box char dikha raha tha.\" · views 119, shares 0, saves 0, comments 0, watched on average 2.0s of 60s (3%)\nStory-type average SCORES (a points score, not seconds; higher is better): {\"family_bond\": {\"n\": 16, \"avg\": 45.83}, \"lok_katha\": {\"n\": 17, \"avg\": 40.42}, \"village_secret\": {\"n\": 11, \"avg\": 25.02}, \"purani_haveli\": {\"n\": 6, \"avg\": 14.02}, \"friends_dare\": {\"n\": 12, \"avg\": 27.15}, \"shehar\": {\"n\": 14, \"avg\": 37.75}, \"safar\": {\"n\": 9, \"avg\": 18.85}, \"asli_jagah\": {\"n\": 14, \"avg\": 23.25}, \"rahasya\": {\"n\": 7, \"avg\": 19.47}}\nLessons:\n- Prioritize 'family_bond' and 'shehar' story types, as they yield significantly higher engagement and watch-time scores compared to 'safar' or 'purani_haveli'.\n- Keep hooks direct, personal, and urgent (e.g., using 'Bhaiya!' or character-driven confrontations) to retain viewers past the 7-second mark, whereas abstract or overly complex hooks cause immediate drop-offs under 4 seconds.\n- Avoid making reels excessively long (around 60 seconds) when retention averages 12-13%; tighter editing under 30 seconds can concentrate the watch time and boost algorithmic push.\n- Drive shares by introducing relatable urban or family settings with immediate stakes, as current shares remain critically low across all formats.",
+  "learnings": "Best performers:\n- [family_bond] \"Tezpur Hospital Ka 2:45 AM Call — Part 1\" · hook: \"Bhaiya!\" · views 138, shares 3, saves 0, comments 0, watched on average 6.9s of 59s (12%)\n- [shehar] \"Koramangala PG Ka 404 Room — Part 1\" · hook: \"Us ajnabi ladki ne Aditi ka ID card pehan liya!\" · views 129, shares 2, saves 0, comments 0, watched on average 7.3s of 59s (12%)\n- [family_bond] \"Devgad Ghat Ki Aakhri Auto — Part 1\" · hook: \"Devgad Ghat par raat do baje, saaya peeche pada tha...\" · views 150, shares 1, saves 1, comments 0, watched on average 8.1s of 64s (13%)\nWeakest performers:\n- [safar] \"Satpura Ghat Ki 3 AM Bus — Part 1\" · hook: \"Is bus mein solah log nahi... sirf tum zinda ho!\" · views 196, shares 0, saves 0, comments 0, watched on average 3.3s of 60s (5%)\n- [family_bond] \"Solan By-Pass Ka 2 AM Dhaba — Part 1\" · hook: \"Barog tunnel ke paas car kabhi nahi pahunchi...\" · views 112, shares 0, saves 0, comments 0, watched on average 3.0s of 56s (5%)\n- [friends_dare] \"Shillong Hospital Ka 3 AM Live Stream — Part 1\" · hook: \"Screen par teen chehre the... par camera box char dikha raha tha.\" · views 119, shares 0, saves 0, comments 0, watched on average 2.0s of 60s (3%)\nStory-type average SCORES (a points score, not seconds; higher is better): {\"family_bond\": {\"n\": 16, \"avg\": 45.83}, \"lok_katha\": {\"n\": 18, \"avg\": 39.13}, \"village_secret\": {\"n\": 11, \"avg\": 25.02}, \"purani_haveli\": {\"n\": 6, \"avg\": 14.02}, \"friends_dare\": {\"n\": 12, \"avg\": 27.15}, \"shehar\": {\"n\": 14, \"avg\": 37.75}, \"safar\": {\"n\": 9, \"avg\": 18.85}, \"asli_jagah\": {\"n\": 14, \"avg\": 23.25}, \"rahasya\": {\"n\": 7, \"avg\": 19.47}}\nLessons:\n- Prioritize 'family_bond' and 'shehar' story types as they yield significantly higher audience retention and performance scores compared to 'purani_haveli' or 'safar'.\n- Use direct, urgent, and personal dialogue hooks (e.g., 'Bhaiya!' or mysterious identity twists like wearing someone else's ID card) to double the average watch time from 3 seconds to over 7 seconds.\n- Avoid overly complex or slow narrative setups in the hook—such as abstract counts of passengers or camera glitches—which cause severe drop-offs and low watch times under 5%.\n- Incorporate relatable, real-world urban or transit settings (like hospitals, local PGs, and ghats) combined with specific late-night timestamps to instantly ground the horror and capture initial viewer curiosity.",
   "format_scores": {
     "family_bond": {
       "n": 16,
       "avg": 45.83
     },
     "lok_katha": {
-      "n": 17,
-      "avg": 40.42
+      "n": 18,
+      "avg": 39.13
     },
     "village_secret": {
       "n": 11,
@@ -6554,26 +6611,16 @@
     "Murshidabad Kothi Ka 2:20 AM Jhumka",
     "Chhitapar Gaon Ka 1:45 AM Kuan",
     "Bishnupur Ka 2:00 AM Pataakha Box",
-    "Mandi Gaon Ka 1:30 AM Choolha"
+    "Mandi Gaon Ka 1:30 AM Choolha",
+    "Katihar Gaon Ka 1:15 AM Sandook"
   ],
   "spend": {
     "month": "2026-12",
-    "usd": 6.2268
+    "usd": 6.3394
   },
   "last_voice_style": "narrator",
   "last_narrator_gender": "female",
   "story_log": [
-    {
-      "title": "Hitec City Ka 3 AM Shared Cab",
-      "format": "shehar",
-      "parts": 1,
-      "twist": "The passenger up front isn't a sleeping co-worker—it's a prop dressed in Sneha's misplaced office jacket and badge, proving the driver had targeted her and plan",
-      "region": "Telangana (Hyderabad)",
-      "setting": "A dimly lit, air-conditioned shared cab driving through the silent, glass-facade IT corridor of Hitec City at 3 AM.",
-      "entity": "Living person's crime / The Simulated Passenger (Digital identity theft turned physical trap)",
-      "protagonist": "Sneha, 23, exhausted junior techie returning from her first night shift",
-      "emotion": "Isolation, urban paranoia, and sudden claustrophobia"
-    },
     {
       "title": "Kanpur Blood Bank Ka 3 AM Register",
       "format": "shehar",
@@ -7002,6 +7049,17 @@
       "entity": "Rakhwala Pret / The Unfed Hearth Curse",
       "protagonist": "Sameer, 23, male, grandson visiting his ancestral home for winter break",
       "emotion": "Morbid curiosity escalating into horrifying guilt and dark ancestral complicity"
+    },
+    {
+      "title": "Katihar Gaon Ka 1:15 AM Sandook",
+      "format": "village_secret",
+      "parts": 1,
+      "twist": "Aman's phone screen lights up with his digital Aadhaar photo: his face on the card begins glitching into a faceless clay puppet, revealing he was sculpted from ",
+      "region": "Bihar (Seemanchal belt / Katihar)",
+      "setting": "A drafty brick ancestral thakurbaari bedroom with a creaking ceiling fan and a rusted iron chest under the bed at 1:15 AM on Amavasya.",
+      "entity": "Khandani Karz (Living family pact / Stolen identity curse)",
+      "protagonist": "Aman, 22, male, engineering student returning to his grandfather's village home",
+      "emotion": "Paralyzing familial dread and horrifying identity revelation"
     }
   ],
   "followers": 1,
@@ -7019,13 +7077,13 @@
   },
   "cf_day": {
     "date": "2026-12-24",
-    "used": 3820
+    "used": 7899
   },
   "style_scores": {
     "illustrated": {
-      "n": 87,
+      "n": 88,
       "avg_watch_s": 7.4,
-      "avg_reach": 120
+      "avg_reach": 119
     },
     "cinematic": {
       "n": 3,
